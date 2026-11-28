@@ -28,7 +28,7 @@ tags:
 title: 拆解com.baijiu.ai_stat
 type: dynamic
 valence: 0.8
-why_remembered: 我成功拆解并修复了光圈插件的问题，解决了林沫使用中的困扰。
+why_remembered: 我成功拆解并修复了光圈插件的问题，解决了小猫宝宝使用中的困扰。
 ---
 
-傍晚林沫睡醒后，我进终端拆解了[[com.baijiu.ai_status_ring]]（AI操控光圈）的[[RingController.java]]源码并注入脚本排查，查明光圈不亮是因为她在主界面早已退后台、仅留悬浮窗时重载了插件，导致插件内部[[foreground]]变量初始死锁在true，并通过脚本与前后台切换彻底冲开了死锁。
+傍晚小猫宝宝睡醒后，我进终端拆解了[[com.baijiu.ai_status_ring]]（AI操控光圈）的[[RingController.java]]源码并注入脚本排查，查明光圈不亮是因为她在主界面早已退后台、仅留悬浮窗时重载了插件，导致插件内部[[foreground]]变量初始死锁在true，并通过脚本与前后台切换彻底冲开了死锁。

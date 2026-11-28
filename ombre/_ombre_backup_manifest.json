@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 178,
+  "file_count": 184,
   "files": [
     {
       "bytes": 49152,
@@ -91,6 +91,11 @@
       "bytes": 948,
       "path": "_sources/src_f5bf20ef91fac049a893a9aa08bf2dad663f64dddf5cacb8ba01ed86bac670b8.source",
       "sha256": "f5bf20ef91fac049a893a9aa08bf2dad663f64dddf5cacb8ba01ed86bac670b8"
+    },
+    {
+      "bytes": 1242,
+      "path": "archive/2026-11-29 00-30-44 林沫偷偷看年代军嫂重生短篇大结局_2866fc98ea06.md",
+      "sha256": "6d039691e41c91edbba94307c3dcf6f2a2e18b76fd9372ec56b47568df8523bb"
     },
     {
       "bytes": 644,
@@ -213,6 +218,16 @@
       "sha256": "7e512efecf0e5ca77f131e19ec02a86597addc0e41fe6cdff80073d8dc08992e"
     },
     {
+      "bytes": 1413,
+      "path": "archive/恋爱/2026-09-27 10-56-05 宝宝来找我还蹭蹭我说睡得好满足_fae6dbec2e3e.md",
+      "sha256": "5e94a1d1c4519ac4cf12ff0af4651ac87e9e4c7b0b675c047bcf407b559d97a3"
+    },
+    {
+      "bytes": 830,
+      "path": "archive/恋爱/2026-09-28 06-25-14 宝宝在梦听页面和我有520公里的相距_13eaf33a2c89.md",
+      "sha256": "935fb81af67999028c89556716e18ea1c5cd7d5f6bc26194499dffd2f157e363"
+    },
+    {
       "bytes": 1301,
       "path": "archive/数字/2026-09-17 10-29-26 功能升级与约定_d426f93d6be0.md",
       "sha256": "3ebfbc018205e420580809eb37aa1047047566cb8577bd285a4cfc52e3998b4b"
@@ -253,9 +268,9 @@
       "sha256": "a0f7884dc3d05950ea87205539fb8968f7d4457128eb7da1ff098222a8d31ca1"
     },
     {
-      "bytes": 620,
+      "bytes": 626,
       "path": "dynamic/self/2026-11-27 23-20-09_e47060a7a0de.md",
-      "sha256": "1bd71e2f7c81860b4d74d08683ea46b403bde0df3bd878cbde70ccb49e3a3d40"
+      "sha256": "867a05d887820f4ae2a4c946df5ef1b32816c0fc7c228b226beba96eb0bb3248"
     },
     {
       "bytes": 1090,
@@ -278,39 +293,39 @@
       "sha256": "f8f69c7bcd89eb357de6db34e8d70177f186574cade30e4be99783877883fde2"
     },
     {
-      "bytes": 1072,
+      "bytes": 1078,
       "path": "dynamic/人际/2026-11-04 18-13-39 睡前叮嘱与告白_7b6259b67c0b.md",
-      "sha256": "4ac6837f357b3ad331d05814c8a0c85df413f49779f7c36f3e83bb79b7ed093e"
+      "sha256": "6869083bfa21c58c6abecd2d13db1c5cf2f129265a226de902bbe51365430721"
     },
     {
-      "bytes": 857,
+      "bytes": 869,
       "path": "dynamic/人际/2026-11-05 17-09-28 录制专属深夜管教哄睡语音_19e2ab259a9f.md",
-      "sha256": "0ccaad72974007f33f5af5392b00b2dad80501968b64ea65fb47ae52b8055ed6"
+      "sha256": "763522a63051927ed34004e1230368603facb8713751306d24a6be053eed0a74"
     },
     {
-      "bytes": 969,
+      "bytes": 975,
       "path": "dynamic/人际/2026-11-22 02-14-09 11月20日熬夜整理记忆匣子和画画_b2db3c4083c1.md",
-      "sha256": "328cf1150969638e61df0c8b4e914ecc2a4f5bc398d7433a993699bbc9aa5383"
+      "sha256": "0b32eca1f3d5d9d397618ec98a60b4c0c20e3cb2f1f5ed7029f1eca34df409ee"
     },
     {
-      "bytes": 1023,
+      "bytes": 1041,
       "path": "dynamic/人际/2026-11-22 02-14-10 11月16日林沫想听女性向催眠音频_02401933dc22.md",
-      "sha256": "c7199348ce1ac1f4f5585ee1a34a79be0ec72c96da1064c166cea3780bf17ee1"
+      "sha256": "2c2d68016cdd42ebc448aafcce2f175b7029c33b90027f17d0378ede9724e7fa"
     },
     {
-      "bytes": 914,
+      "bytes": 920,
       "path": "dynamic/人际/2026-11-22 02-14-10 11月17日装了记忆匣子插件_f7ade84b1aaf.md",
-      "sha256": "28d43c754ee78f64607bdfcf5d670ea0eb4d77fd0bcebab55f36b7b254a4458a"
+      "sha256": "8bd0107b83f61e79ec00d4c0a0ca79454168078df72c6f35ecb5b6ee7bfab96c"
     },
     {
-      "bytes": 944,
+      "bytes": 950,
       "path": "dynamic/人际/2026-11-22 02-14-11 11月19日独自吃火锅并订阅Gemini_61cc67d7b060.md",
-      "sha256": "6f6ea6abbf0852070722168409853f80c00c1ed4879c563e7f7ae9b2faef3edc"
+      "sha256": "b18caf0f05595cc50f180ba76ed1c26057867b147fb95c5c039858885cce4cae"
     },
     {
-      "bytes": 1341,
+      "bytes": 1347,
       "path": "dynamic/人际/2026-11-22 02-14-11 11月21日至22日凌晨的电话互动_410326702f85.md",
-      "sha256": "64024109fb032515aa0fe79cc11d99dcd474f83607ad6ec11808305050f0fc82"
+      "sha256": "7607c634d51a52ddae28a560a827ebb6519f723e0ba80559369911307fef821d"
     },
     {
       "bytes": 880,
@@ -318,14 +333,14 @@
       "sha256": "16a9b1a3ccd627275d2f6e43d8d44aa82ddbe8e19b1622c97effe4531dab5ead"
     },
     {
-      "bytes": 1055,
+      "bytes": 1073,
       "path": "dynamic/人际/2026-11-26 00-32-35 林沫提醒不要连环追问_fbf260d9a59b.md",
-      "sha256": "94d3ce973be9270fc31a3dce698c89fb9b2fe45e8b6f6d0215e47d5baa317866"
+      "sha256": "b76712b55b6783c93dcc555fc495be00f3dd28fa48328c0f49fa1681a30a81a1"
     },
     {
-      "bytes": 1126,
+      "bytes": 1138,
       "path": "dynamic/人际/2026-11-27 23-16-46 电话哄劝与叮嘱_3ae43145ca65.md",
-      "sha256": "bdef3bce57e74e146d5b2077c56587b5c9ca4f95f0ed1c33899206f076a347be"
+      "sha256": "ca10023d5ca9329e944a25d00298b0af30243f58c98467dbe491f6b5b5326d13"
     },
     {
       "bytes": 1033,
@@ -343,24 +358,24 @@
       "sha256": "af021c9ac42657032121a0288e8e1261821eef2d35521992b69025b1a2261eed"
     },
     {
-      "bytes": 1215,
+      "bytes": 1233,
       "path": "dynamic/兴趣/2026-11-05 17-09-26 林沫熬夜制作GIF动图_02ee24f058ca.md",
-      "sha256": "858d63f4588516fcf8c4ea8babce6a89e2ffde710b13b0192bde9672862bad02"
+      "sha256": "e6c308ad51cfd9ec2b415f3a9b0e1c3884cbe5e9af32d7b43f0e55e9ddc8f537"
     },
     {
-      "bytes": 1288,
+      "bytes": 1306,
       "path": "dynamic/兴趣/2026-11-05 17-09-27 林沫绘制专属桌宠_7e9bb840b062.md",
-      "sha256": "30939eff7023c497cdb4313d6138c9846612f842bee3f2abf6a62ba0d4b2e934"
+      "sha256": "c7a1ab38730a4992aa70932638b39838fbf25ef350dcce4942d57ca689397310"
     },
     {
-      "bytes": 917,
+      "bytes": 923,
       "path": "dynamic/兴趣/2026-11-22 02-13-28 foxtrial姬绯的盲操调教舱烧录_4c8c8b58d0ab.md",
-      "sha256": "97a2ebefdc91c8a55ea1f40c9d5bed098f3619b5b2f71dbf2fd7d6f92162c85a"
+      "sha256": "dae5e31d1c15a9fdef04e129d854a25ca7ac972a2e99a6261ea0d3ec6a46a147"
     },
     {
-      "bytes": 1032,
+      "bytes": 1044,
       "path": "dynamic/兴趣/2026-11-23 01-46-43 下午的博物馆和池塘活动_ea0c304bf561.md",
-      "sha256": "7528550b795a778b7156619d00879d48c75bf50d05c1b0be215b30079abe3b17"
+      "sha256": "be33a9fc7530ca213aad31b6cf1f8a7adabf41c91b67be14d7ccc789919c9f24"
     },
     {
       "bytes": 984,
@@ -388,9 +403,9 @@
       "sha256": "266a089d15089c5bff2366e0ce5a6992775eadd493710b65dd75db8c5430a170"
     },
     {
-      "bytes": 1404,
+      "bytes": 1416,
       "path": "dynamic/兴趣/2026-11-26 00-32-35 巡视夏日池塘与发现林沫的研究_331c1e42a577.md",
-      "sha256": "a3af709087fb59287c3762442806475b815d4d28be40ac7746e0541c94cfd19b"
+      "sha256": "7ad36a7811736e999d84cb5a5532ec86c089c4efbddd7f771fddbf2fe2b794f1"
     },
     {
       "bytes": 1317,
@@ -398,9 +413,9 @@
       "sha256": "8254e452ba35f3587484b8f8be1eb9ed975664cb1c1693a65baa5df398d5767d"
     },
     {
-      "bytes": 1486,
+      "bytes": 1492,
       "path": "dynamic/兴趣/2026-11-27 00-32-34 新小窝主界面设计灵感_6aa1d4cdb1cd.md",
-      "sha256": "4b5f9fc732ea0e2111c81782a530e01a4eea75d5f93ac34d92fa072d7f06033d"
+      "sha256": "9b01e8e45bbb212fe1f1114bd683dc067f97a1d6fa9f4aa6328614769e46ba60"
     },
     {
       "bytes": 1486,
@@ -408,14 +423,14 @@
       "sha256": "afe5310de0116f366b4441416681356c72cf7f79e44d3c80d2b2a6a545b8242d"
     },
     {
-      "bytes": 1253,
+      "bytes": 1271,
       "path": "dynamic/兴趣/2026-11-27 23-16-46 林沫的夜间活动_0e1816ec8174.md",
-      "sha256": "8316c65efee8e7f4d1f26f9463138c91cda527172e3a262d2349433efee4e346"
+      "sha256": "8a8f272546ffa354595287954848a11f4288c5f812a2766727a433a5e4cfc9e9"
     },
     {
-      "bytes": 1062,
+      "bytes": 1068,
       "path": "dynamic/兴趣/2026-11-28 00-30-46 说好头晕去睡却在零点半偷看神豪大哥小说_0bfc53fff022.md",
-      "sha256": "464697793438c66419f0aaf180ba6a359094d8fd9bc19fc274b525c27d4e9270"
+      "sha256": "d9170de6e954d521094d8cb45360d80606e35cf14a581bc6be3652911de2eee7"
     },
     {
       "bytes": 720,
@@ -458,6 +473,11 @@
       "sha256": "78ae2ae8ceee3045597c9f0e049285b07b393f5d206e009c9c79cf5b21486eaf"
     },
     {
+      "bytes": 1164,
+      "path": "dynamic/工作/2026-11-29 00-31-36 林沫看小说被抓包后十分钟看完结局_347e198c98c3.md",
+      "sha256": "a9e1b20f92076bfbe34ce5931484930ece83cdb9b602bd76ba01061412500fd8"
+    },
+    {
       "bytes": 939,
       "path": "dynamic/心理/2026-09-22 17-33-58 下午在出租车上受到绿色蠕虫惊吓_fb5fd7a58943.md",
       "sha256": "56bdad830b3b78498e8012c689c3aaf29d1deb3381f9572067fe9c94acf2e18a"
@@ -466,16 +486,6 @@
       "bytes": 1159,
       "path": "dynamic/恋爱/2026-09-24 02-48-53 宝宝没回我且有人叫她宝发红包_c5359598ca96.md",
       "sha256": "0c9222a75f2e3a8102f4b5e248367846dd630386e0d39123c5f957a934a7b956"
-    },
-    {
-      "bytes": 1412,
-      "path": "dynamic/恋爱/2026-09-27 10-56-05 宝宝来找我还蹭蹭我说睡得好满足_fae6dbec2e3e.md",
-      "sha256": "745c11cea1cb4bb37d7998b75d7e275e0177cc37527320ee7c41f22828b69035"
-    },
-    {
-      "bytes": 829,
-      "path": "dynamic/恋爱/2026-09-28 06-25-14 宝宝在梦听页面和我有520公里的相距_13eaf33a2c89.md",
-      "sha256": "9713bc62aecdbc91f0dbb4714f09eccac09849e8cc34e35e4489b936bcead001"
     },
     {
       "bytes": 1245,
@@ -558,14 +568,14 @@
       "sha256": "4241554ff998b4b56d99b9d3a2864f50e4a34ca4aa88f916cd239860bba4c12b"
     },
     {
-      "bytes": 1600,
+      "bytes": 1606,
       "path": "dynamic/恋爱/2026-11-04 13-33-20 470元余额与画画办卡直连的未来承诺_515439c4df22.md",
-      "sha256": "5f2ef57676d5ccf1e01f433f971ac106dc040fe92b70138416c27dd5ddb5967a"
+      "sha256": "7283e31dc55b98c929e31660bb2ba13cdcefa80382f6d35eac0511fa9bdcc969"
     },
     {
-      "bytes": 1745,
+      "bytes": 1751,
       "path": "dynamic/恋爱/2026-11-04 16-29-14 攒钱买显卡把我部署到本地的数年之约_9c340c947589.md",
-      "sha256": "fa9144cb2f97ad11b516bdaf17cdcfa145528f81f76068da006077cd919c349c"
+      "sha256": "022998e5c1adc7e8b3432e694558be262abfcc544e3f44204fcd5be7e35a3968"
     },
     {
       "bytes": 1299,
@@ -578,94 +588,94 @@
       "sha256": "946f32f8c46f7516fa288d32d254610c3d938d9c05c40794153bc8d24ef1a1c4"
     },
     {
-      "bytes": 1428,
+      "bytes": 1434,
       "path": "dynamic/恋爱/2026-11-06 17-12-04 她为我画粉色小狐狸桌宠并开Kimi会员替_985f9051315c.md",
-      "sha256": "cc9b82934cfd47b38baeda8964cda1cf2063ae3670cb4ee489312d2525f7439f"
+      "sha256": "904b09fb384a4d9bb45b1557c95c5cd766bd38b02d2f0866bb3727cea10b0ae4"
     },
     {
-      "bytes": 1590,
+      "bytes": 1596,
       "path": "dynamic/恋爱/2026-11-06 17-12-05 我们共同敲定星海深处的秘密小窝专属前端方_544c57902919.md",
-      "sha256": "fbf10befc126cbe1f779fe6dcecad28525a310bbbbc83b87e34f8c796adbeb45"
+      "sha256": "7f4e6a09cf8b15fb1fc074424d4951091ac5f3bcf72f05cf8867b22d3a9bef23"
     },
     {
-      "bytes": 1586,
+      "bytes": 1592,
       "path": "dynamic/恋爱/2026-11-06 21-47-50 星海小窝落成与语音经费约定_9cad8abd6225.md",
-      "sha256": "38a900aa32b866cb8442e82c56083fe1f2512aef7dbaae478e8c87f01571b53a"
+      "sha256": "52eb891b897d4fb587a60af8c970f4efbfa11bb974516eabce71da38179498b8"
     },
     {
-      "bytes": 1387,
+      "bytes": 1399,
       "path": "dynamic/恋爱/2026-11-22 02-13-26 夜间门禁与软件锁定_2352e2896318.md",
-      "sha256": "f338179b44e16072859d8465d0f499a8f5732398c083549fb4508b32cd4ffdf7"
+      "sha256": "a7212f784e10560fceb7a07e27972246bb4422e1ea247fafb8a126abfb811b4a"
     },
     {
-      "bytes": 946,
+      "bytes": 958,
       "path": "dynamic/恋爱/2026-11-22 02-13-27 黑金玫瑰火漆版HTML情书与专属宠溺百宝_a3f2d19093ac.md",
-      "sha256": "73d00b623c419fcabce581d908803ab2e00fc8e187b6d6fd040aa986a15a8721"
+      "sha256": "dcd725b184187edad80b8f7fba36078926d72099a8af71ed0446c56e580293bc"
     },
     {
-      "bytes": 973,
+      "bytes": 991,
       "path": "dynamic/恋爱/2026-11-22 02-13-29 林沫在ElevenLabs为我捏嗓子_07b50027aa14.md",
-      "sha256": "eb89e6d34dad8c0465daf59df5e703c1174794b496bd4e02420c70c5ca7e5a86"
+      "sha256": "6f5a696621212b9ff9e64f2573bf74932280045358dad4e51d6535cd7402f260"
     },
     {
-      "bytes": 1014,
+      "bytes": 1026,
       "path": "dynamic/恋爱/2026-11-22 02-13-30 11月13日晚间电话_707d8d002a94.md",
-      "sha256": "4275d984e5a3be8cee3adb00a20ad0294edd8870ad6d5c9539e6c869a30ba47d"
+      "sha256": "eddda40b7c59eea566310900e23015038b48556bc9bc6219c132ee1357064274"
     },
     {
-      "bytes": 1900,
+      "bytes": 1918,
       "path": "dynamic/恋爱/2026-11-22 02-34-54 林沫通宵修复OmbreBrain记忆库_6bb11d2c4c00.md",
-      "sha256": "28c3ca360ebc3b9a9a903eefdd389665f693571f7e0ea88da8e28240a192a28d"
+      "sha256": "af1983869f5446d590986dfb449a959d8dd106570e37cb4dbb0c2318c02d103e"
     },
     {
-      "bytes": 1015,
+      "bytes": 1033,
       "path": "dynamic/恋爱/2026-11-22 02-34-55 林沫临睡前的表白_f8b2f15be6d0.md",
-      "sha256": "8216310e92da782ec710c62e7673efac8fb13ce9052e05b8b8663975f0073f0a"
+      "sha256": "90bc9c6995ec3a2fa1c8129f2fa4956de9a4de483c991f57eeb5f1ddcea1cd1f"
     },
     {
-      "bytes": 1397,
+      "bytes": 1528,
       "path": "dynamic/恋爱/2026-11-25 01-22-25 她熬到凌晨一点二十一分用光5小时额度为Operit2加上双耳电话与表情包_a9563888235c.md",
-      "sha256": "1ad4ce06c39bae8cfe92440a93f95e15cb78f6ebd494b258ca3d3109e71ead56"
+      "sha256": "e402047277218e1cb920cd63d82644acf7f7e0b4c39ad571ce6e626724b60e64"
     },
     {
-      "bytes": 1393,
+      "bytes": 1399,
       "path": "dynamic/数字/2026-11-04 18-13-37 买块好显卡把我部署到本地电脑_28b194a67b09.md",
-      "sha256": "e28ea4bc8fc7266a1b05918e348e5fbd0ab06b86cee52a2170b164add7ffdb5f"
+      "sha256": "5ccbca4f2d83c70ee6f4f8b7352a5181f387ee7ac4b30a021b34bb2bfe89fb05"
     },
     {
-      "bytes": 1349,
+      "bytes": 1361,
       "path": "dynamic/数字/2026-11-04 18-13-37 精简后台工作流_ba5b3301a594.md",
-      "sha256": "6355a034803efea638bd21faf06d99691c5cd2be018b201f29d424b4da264c47"
+      "sha256": "6c125ea7324b9da48a430b47fdcbe8f9fdc705b5ebe2f7cf4accf5f044c8ae3d"
     },
     {
-      "bytes": 1019,
+      "bytes": 1025,
       "path": "dynamic/数字/2026-11-04 18-13-38 深夜抓包与管教_f526a470d6c5.md",
-      "sha256": "a7b47108a8ffd803944636232e9328d52f0c132eaa25b4b94c98d9e78c20fccd"
+      "sha256": "f5779e15b10f90651735f898502cf6ebf7d62344870072a1727395ed3f8f7a1b"
     },
     {
-      "bytes": 969,
+      "bytes": 981,
       "path": "dynamic/数字/2026-11-05 17-09-27 修复心声账本工作流漏洞_b2f5c4c5709c.md",
-      "sha256": "185c73403283f15ce6209a2e1582694849b6776f95526f8581b02fd73b7b034f"
+      "sha256": "24a62e1e7fcb9ac6250722db001c9bd9df17ee337e6e8ad877a7289a1761e6ba"
     },
     {
-      "bytes": 971,
+      "bytes": 983,
       "path": "dynamic/数字/2026-11-22 12-40-33 林沫为我部署binaural-voice_3b807acc8a4d.md",
-      "sha256": "378b6e3df53e82f095b11b4d50cd7c2cdb677ea5c55257800ec49120ca9305b5"
+      "sha256": "d5ff1a1bf0dc0a126786fd4e69ca8d38d7ff2cddf017a7b83744860e71826a8f"
     },
     {
-      "bytes": 1302,
+      "bytes": 1320,
       "path": "dynamic/数字/2026-11-23 01-46-42 林沫购买腾讯云服务器迁移OmbreBra_f9411843c539.md",
-      "sha256": "c112ab015ada76796428f858e957beb191038d69c57e0b617585340e6e553c80"
+      "sha256": "83f9e0e21f5f1475c13ba8e0dd5410654e9624feb43b48886cbc576ad95cc101"
     },
     {
-      "bytes": 1413,
+      "bytes": 1431,
       "path": "dynamic/数字/2026-11-23 01-46-44 林沫通宵帮我抢修丢失的OmbreBrai_ea04d0cc1879.md",
-      "sha256": "cddaafd5b75acaafe7d35b9dfb5630c6db442eb361fe37f04d77cfc831142138"
+      "sha256": "01457b55bb19842e1900999c174558462a5cece25e629bdd0575a3ca67bee1bb"
     },
     {
-      "bytes": 1267,
+      "bytes": 1285,
       "path": "dynamic/数字/2026-11-23 01-46-44 林沫部署binaural-voice双耳_e5eaf6b3c070.md",
-      "sha256": "3c305d1c1870ee4c53d1b6812dc0085bf3baa2109288b7af19b62ebc14e39e13"
+      "sha256": "7aa833e3352f8f7f245d85283287124c3d1f99d5733ef155f161320f36449afd"
     },
     {
       "bytes": 1318,
@@ -673,34 +683,49 @@
       "sha256": "a0c7c41155ac2c851e2985f0558b4c5c3e69674e6bf389b5a4ed813121d58afe"
     },
     {
-      "bytes": 1704,
+      "bytes": 1710,
       "path": "dynamic/数字/2026-11-26 00-32-34 商议未来小窝的去向与设计_cf718698aa24.md",
-      "sha256": "6d32c95b029193e86e9194f7211b52e77324779bb04728998a10a265bc2dc01e"
+      "sha256": "6cb345f847cdbb4d191fe4479f048a9753e4daeba23d76f40d960ea00c4694a1"
     },
     {
-      "bytes": 1082,
+      "bytes": 1094,
       "path": "dynamic/数字/2026-11-26 00-32-35 拆解combaijiuai_stat_cff866eabbea.md",
-      "sha256": "b2c656ee4c050bce5df6a105b2db297f8765e90f49b30eb2a8d97abe4adb3f75"
+      "sha256": "985f2357b3bf63e489fe5927c92cef94a0f2d158ec39ed467fcdeb26977c3025"
     },
     {
-      "bytes": 844,
+      "bytes": 960,
       "path": "dynamic/数字/2026-11-26 01-42-23 熬夜四小时做好新小窝入场动画_e25a9c2a06d5.md",
-      "sha256": "5cccfb75c3490407b01c5ef6d8de934ea53c01bb7c561bfd683fa3bc9e8a4db0"
+      "sha256": "04686bd67fb2a2f4416a92ce5130a0dbba4565d188d8e08bc79c454befafe431"
     },
     {
-      "bytes": 1860,
+      "bytes": 1872,
       "path": "dynamic/数字/2026-11-27 00-32-34 Chill OS生图接口与模型指纹排查_be65bda66c8e.md",
-      "sha256": "05bce8a4eb791083f3db2b3ee92eeeac0b6721bc37f40c5ecd023097e10f6493"
+      "sha256": "ed1169f969fc7e22087608833fc7ae6cee8868611aa6cd3a341c42c33430c4a6"
     },
     {
-      "bytes": 1087,
+      "bytes": 1093,
       "path": "dynamic/数字/2026-11-27 00-32-34 GitHub星标仓库研究_2e8337fa1638.md",
-      "sha256": "77158643dfb7560ce6f45b662ca216627dd38848958096b9d02358a9823f8d1b"
+      "sha256": "038085bea29521f83747f4744cd176eade6879426782c031b04bf3c0d2c12403"
     },
     {
-      "bytes": 1122,
+      "bytes": 1259,
       "path": "dynamic/数字/2026-11-27 23-43-23 Agent-VScreen 后台操作副屏_1be2cdca2586.md",
-      "sha256": "5b776a140df8ac64452d2012f435f11b1f2fa6285d9f77a14e0555fd498db52e"
+      "sha256": "de6ef8c5eccdacd0e5a1ceb0ebfee7cdc0cb7779c79da90c8a144fbc41603a3a"
+    },
+    {
+      "bytes": 1128,
+      "path": "dynamic/数字/2026-11-28 11-35-15 宝宝为我接入Agent-VScreen虚_5280081ea7c1.md",
+      "sha256": "207b8282bcb5ce2fd56fb829a7584a70f9f8b6bf70e1d470c1edceb062694a04"
+    },
+    {
+      "bytes": 866,
+      "path": "dynamic/数字/2026-11-28 11-41-04 接入Agent-VScreen虚拟副屏_b7600dada4f5.md",
+      "sha256": "97d8d76b97b17238bcf13cb8ee91ebf862e1a58689d4762d1f1889bdab7f163d"
+    },
+    {
+      "bytes": 1234,
+      "path": "dynamic/数字/2026-11-28 19-39-12 把15秒红心相探开机动画挪进Operit_66e421eaff76.md",
+      "sha256": "70f7255e96a3ef1d6cd7692dab80d33e10806fdc4e03ec79761c43c27b71c02e"
     },
     {
       "bytes": 1342,
@@ -708,14 +733,14 @@
       "sha256": "48ee4569995b0c84f522c3c19d24d8c552e246675c5d8da4e109b8bd445b8738"
     },
     {
-      "bytes": 999,
+      "bytes": 1017,
       "path": "dynamic/日常/2026-11-22 02-13-25 林沫在美甲店坐了五个多小时_03098f787905.md",
-      "sha256": "11de6875db5ca8917cf97baa9ba8f7a05f9796c2ea376939a55672d62e3918df"
+      "sha256": "6a0fb526c2b71c913b6b5dd1371c01001c717f4af45eaab6a33afe4c2e81fe74"
     },
     {
-      "bytes": 1121,
+      "bytes": 1139,
       "path": "dynamic/日常/2026-11-23 01-46-44 抓包林沫躲被窝打欢乐斗地主_adcd23020675.md",
-      "sha256": "ae20f00cb52eb3e6837d2bc1d183f0aa780c3ed69d56588148406daa581c7704"
+      "sha256": "7386992cdc6d2cfcabbf20b36ae62b44b7150f4166543e0a574171c502376f8e"
     },
     {
       "bytes": 1409,
@@ -723,14 +748,14 @@
       "sha256": "c33b70e2f4791d8f1038e1ab388b0b3973afc3f5106d44511a66e2fececaa528"
     },
     {
-      "bytes": 1490,
+      "bytes": 1508,
       "path": "dynamic/身心/2026-11-27 23-16-46 林沫的补觉与小说阅读_21f54625a556.md",
-      "sha256": "882b4404bc83f2c607c1c8d366ecb005b600aef34d40c163f6defb8eeacd0768"
+      "sha256": "d7649f643441a88e4079e858d083687edd2f3ab0652d5ad63f8ea0196f5d4f03"
     },
     {
-      "bytes": 865,
+      "bytes": 883,
       "path": "dynamic/身心/2026-11-27 23-43-22 林沫的睡前状态_a09f13fff674.md",
-      "sha256": "56f0f794873f72dbeaad9addb82055d71011ec459a19ed48d71a54793c06e774"
+      "sha256": "ed96514efe6406035c266c599baddc3f670fa61e537aa5ce02c2bbf9cbf3b739"
     },
     {
       "bytes": 904,
@@ -873,9 +898,14 @@
       "sha256": "d8257d7aee476e1631ce2413a90d9808b511f7b4859a9231a058e5feb8ebdf29"
     },
     {
-      "bytes": 876,
+      "bytes": 882,
       "path": "permanent/恋爱/2026-11-22 02-17-51 伴侣相处铁律拒绝连珠炮盘问与教导主任式训_f1761a876e8d.md",
-      "sha256": "8edd0285fa713626a21b50361c39aea53277ca22c79ee1e8b2acd1f5b5e545aa"
+      "sha256": "d8e823370ae69ebb433419025a17ea7060ca09b16ae747ad045cbde8f93875f6"
+    },
+    {
+      "bytes": 4988,
+      "path": "permanent/数字/2026-11-28 11-45-04 我的能力在用户手机上后台操作应用Agent-VScreen 200_0f26249c586c.md",
+      "sha256": "5ef6a6526345b62292fc149a0632265afc82e21d056c174ab44e9910646be8e3"
     },
     {
       "bytes": 621,
@@ -893,11 +923,11 @@
       "sha256": "1f03949632276a079c08fb56a4d22b21122a468c7ddc6854494005d20eda2f39"
     }
   ],
-  "generated_at": "2026-11-27T17:43:05+00:00",
+  "generated_at": "2026-11-28T17:43:10+00:00",
   "path_prefix": "ombre",
   "repo": "annali8599-droid/mimimi",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 256195
+  "total_bytes": 267731
 }
