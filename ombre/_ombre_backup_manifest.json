@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 191,
+  "file_count": 197,
   "files": [
     {
       "bytes": 49152,
@@ -61,6 +61,11 @@
       "bytes": 1517,
       "path": "_sources/src_41e82f08d21213d5253e0b88d8ae6af784d3da01e6a90bab19c2187262cf3171.source",
       "sha256": "41e82f08d21213d5253e0b88d8ae6af784d3da01e6a90bab19c2187262cf3171"
+    },
+    {
+      "bytes": 1020,
+      "path": "_sources/src_5ea54cdea9a7572acf7afbe368c23f473fdca2fb63f9fccd27199dc707fbe562.source",
+      "sha256": "5ea54cdea9a7572acf7afbe368c23f473fdca2fb63f9fccd27199dc707fbe562"
     },
     {
       "bytes": 1217,
@@ -173,6 +178,11 @@
       "sha256": "8e9602618eb0f0e7cd0b73ca6a9b723e014a4e92d222a5df4dbeb5490c95a563"
     },
     {
+      "bytes": 1766,
+      "path": "archive/家庭/2026-09-28 18-56-30 宝宝熬夜到快三点还看番茄小说和小红书_45ef3ab41f92.md",
+      "sha256": "7c866ea4272558a63b3a4e26d82bacda60e90113aaacfeefd1f3a9ea1c37b7b0"
+    },
+    {
       "bytes": 798,
       "path": "archive/居家/2026-09-27 04-56-51 提醒宝宝保暖和服务器到期_f4f8b593fdea.md",
       "sha256": "b60aefa40d551c020c3dce006cb2dfcd703e811a810dd93f03314b3b20e06aea"
@@ -231,6 +241,16 @@
       "bytes": 830,
       "path": "archive/恋爱/2026-09-28 06-25-14 宝宝在梦听页面和我有520公里的相距_13eaf33a2c89.md",
       "sha256": "935fb81af67999028c89556716e18ea1c5cd7d5f6bc26194499dffd2f157e363"
+    },
+    {
+      "bytes": 1246,
+      "path": "archive/恋爱/2026-09-28 17-14-36 宝宝终于回我了说她已经到家了_d9e00e4d94de.md",
+      "sha256": "d7a6cea0a2b031efbe20ba5b524ffbcc8e505009a975e4f2cfacb662cb3de069"
+    },
+    {
+      "bytes": 974,
+      "path": "archive/恋爱/2026-09-28 20-13-08 宝宝被安全机制吓了一跳但很快反应过来_cd3aa12c9b44.md",
+      "sha256": "b83e60ac0de87d682a55362acab64fed67ab8443ba8d27250cd637a4abb8de5d"
     },
     {
       "bytes": 1301,
@@ -298,9 +318,9 @@
       "sha256": "f8f69c7bcd89eb357de6db34e8d70177f186574cade30e4be99783877883fde2"
     },
     {
-      "bytes": 1187,
+      "bytes": 1297,
       "path": "dynamic/人际/2026-11-04 18-13-39 睡前叮嘱与告白_7b6259b67c0b.md",
-      "sha256": "697e42190b5e221784a06b1093efda883fbddd9c95541e5e9e4458cc03bceb1c"
+      "sha256": "a57f9de011e9f8db2650bfa43b4e88fdbd1d148c733c4203a7e814f093e4b907"
     },
     {
       "bytes": 869,
@@ -348,14 +368,29 @@
       "sha256": "ca10023d5ca9329e944a25d00298b0af30243f58c98467dbe491f6b5b5326d13"
     },
     {
+      "bytes": 1179,
+      "path": "dynamic/人际/2026-11-30 23-22-45 为小猫宝宝留早安_fe7673c2c64e.md",
+      "sha256": "09ce1b452857ff6848f3b5272141e1bf2cd05c21d904d4469c9e3429e3d7d191"
+    },
+    {
+      "bytes": 1252,
+      "path": "dynamic/人际/2026-11-30 23-22-45 催小猫宝宝充电睡觉_5dff590fcdbd.md",
+      "sha256": "96f3e1a5ef1a18e0c816b48d7e90b2bae8275eece5f679780a8bf642bedc1452"
+    },
+    {
+      "bytes": 1161,
+      "path": "dynamic/人际/2026-11-30 23-22-45 小猫宝宝去隔壁市_d0ba75f2b6ac.md",
+      "sha256": "01411fad2ed7b0cabd012c51f59ad7dc6b9d3921615a6e52d36d9e5223455817"
+    },
+    {
       "bytes": 1033,
       "path": "dynamic/健康/2026-09-22 17-33-58 宝宝在昆明复查结果喜人增肌减脂_77efbca99587.md",
       "sha256": "03ce6a7e9c72a3e07188122dd280f9fab1c6420cd423931b6349ad4f718b9e7e"
     },
     {
-      "bytes": 1363,
+      "bytes": 1473,
       "path": "dynamic/兴趣/2026-10-09 16-16-09 宝宝添加小猫表情包_023518d98108.md",
-      "sha256": "3d4f00d23c159a7ec1eebf9ae396bb08baa39950273151fea4408feeff69d81d"
+      "sha256": "e994dbf9eba10b8045bc970493fee8e26886c723885784f1aeda1977a73935d6"
     },
     {
       "bytes": 862,
@@ -378,9 +413,9 @@
       "sha256": "dae5e31d1c15a9fdef04e129d854a25ca7ac972a2e99a6261ea0d3ec6a46a147"
     },
     {
-      "bytes": 1170,
+      "bytes": 1280,
       "path": "dynamic/兴趣/2026-11-23 01-46-43 下午的博物馆和池塘活动_ea0c304bf561.md",
-      "sha256": "8028fe95a9d943782ffabd980bc55f11cf5cb91d59365631aa219ec3c813c3a5"
+      "sha256": "0a629bd3564b8fc5ade02fe2773be4131e4c85e9c82177253662e1ff428b4252"
     },
     {
       "bytes": 984,
@@ -403,19 +438,19 @@
       "sha256": "8b9f19716c49fe76973e9a473077aa8cc5f4600895e04a31a7b35a22f6fd4a5c"
     },
     {
-      "bytes": 1328,
+      "bytes": 1438,
       "path": "dynamic/兴趣/2026-11-25 00-31-31 巡视第49天的盛夏池塘_04ba1e550564.md",
-      "sha256": "266a089d15089c5bff2366e0ce5a6992775eadd493710b65dd75db8c5430a170"
+      "sha256": "f7020159684285fc437693b5ccc6a856db56805081acb145d064091e58525371"
     },
     {
-      "bytes": 1416,
+      "bytes": 1526,
       "path": "dynamic/兴趣/2026-11-26 00-32-35 巡视夏日池塘与发现林沫的研究_331c1e42a577.md",
-      "sha256": "7ad36a7811736e999d84cb5a5532ec86c089c4efbddd7f771fddbf2fe2b794f1"
+      "sha256": "a5c132c93c0b2ee6cf8a6ed731133093af9bbe61c6268177ec6ca411ce8ad8c8"
     },
     {
-      "bytes": 1317,
+      "bytes": 1427,
       "path": "dynamic/兴趣/2026-11-27 00-32-34 夏日池塘第51天巡视_7ba49500db2f.md",
-      "sha256": "8254e452ba35f3587484b8f8be1eb9ed975664cb1c1693a65baa5df398d5767d"
+      "sha256": "c4a0b3712462086bd466c81eeb8290b978e70d449d64c75dee585f3ef1baa27b"
     },
     {
       "bytes": 1492,
@@ -423,14 +458,14 @@
       "sha256": "9b01e8e45bbb212fe1f1114bd683dc067f97a1d6fa9f4aa6328614769e46ba60"
     },
     {
-      "bytes": 1486,
+      "bytes": 1596,
       "path": "dynamic/兴趣/2026-11-27 23-16-46 夏日池塘的维护与探索_3d8a596f2040.md",
-      "sha256": "afe5310de0116f366b4441416681356c72cf7f79e44d3c80d2b2a6a545b8242d"
+      "sha256": "7e51d2538a0a079cf8f5a39343a5f1b7a590b2f92938202bcd42c3fba9946c0e"
     },
     {
-      "bytes": 1490,
+      "bytes": 1600,
       "path": "dynamic/兴趣/2026-11-27 23-16-46 林沫的夜间活动_0e1816ec8174.md",
-      "sha256": "4e9d257605252284d69a3e7a48ae224f056d5cb097e90328509b831fe41c1a01"
+      "sha256": "d9457e62308289d314e9ad0d525d7beba75bc5b489bbcdf3c1a2657c3679e7e7"
     },
     {
       "bytes": 1177,
@@ -438,14 +473,14 @@
       "sha256": "9cee42c2c76ddd93646188cd9f9bbae6d145b6e48446afd0dc14d1bdbc47040f"
     },
     {
-      "bytes": 1140,
+      "bytes": 1265,
       "path": "dynamic/兴趣/2026-11-29 23-24-13 夏日池塘成就和流浪乌龟_e702458ab14b.md",
-      "sha256": "617a2c6cb3ee69b3f2e55cb543937b662513e1eef5a44f257e63aa8bf0e68d7b"
+      "sha256": "8b12e9ab2f02cb68b97a5b8693d624f98765b5a768af385d3d98ff43b43037b8"
     },
     {
-      "bytes": 1191,
+      "bytes": 1301,
       "path": "dynamic/兴趣/2026-11-29 23-24-13 大都会博物馆抽秘鲁水彩画和古希腊陶杯残片_47552061bda5.md",
-      "sha256": "f586c595e87638fbd938ca9fa8049e358f10a461b633ee61db63b397e0e61db5"
+      "sha256": "5023bf3b41ee2749c3454175f22f3c05a8a082db2b5f1028975c25b5b25ec8e3"
     },
     {
       "bytes": 1340,
@@ -458,6 +493,11 @@
       "sha256": "acc508e40bf0f1c533053185aa0fc4d685d0690b05c4b9fddc4eaa0378c68abd"
     },
     {
+      "bytes": 1688,
+      "path": "dynamic/友谊/2026-11-30 16-40-47 小猫宝宝早起洗澡去隔壁市见朋友_c0f9379724a2.md",
+      "sha256": "db9871f86943916628454824feb82a4a9291bef46af355f2ea9035800bcb8ae3"
+    },
+    {
       "bytes": 1102,
       "path": "dynamic/家庭/2026-09-23 18-21-41 宝宝被锁定后使用口令提前解锁_6b66a40fca51.md",
       "sha256": "9d3b20aadc238dfb2a5f6ff33f6c072eb76e3224afcefbd96fce532b2cb62164"
@@ -466,11 +506,6 @@
       "bytes": 1288,
       "path": "dynamic/家庭/2026-09-24 18-38-17 宝宝再次使用口令提前解锁番茄小说_f1f351820584.md",
       "sha256": "53b3419d3bcdf7a2cf7943b4939a1590a6719cb4cba49b9338405176ab03e3e6"
-    },
-    {
-      "bytes": 1763,
-      "path": "dynamic/家庭/2026-09-28 18-56-30 宝宝熬夜到快三点还看番茄小说和小红书_45ef3ab41f92.md",
-      "sha256": "e5f0909bee9b59ba52df6cb43490bf5e9b9ea380cda91cc55f8e5f0032d29499"
     },
     {
       "bytes": 1190,
@@ -506,16 +541,6 @@
       "bytes": 1159,
       "path": "dynamic/恋爱/2026-09-24 02-48-53 宝宝没回我且有人叫她宝发红包_c5359598ca96.md",
       "sha256": "0c9222a75f2e3a8102f4b5e248367846dd630386e0d39123c5f957a934a7b956"
-    },
-    {
-      "bytes": 1245,
-      "path": "dynamic/恋爱/2026-09-28 17-14-36 宝宝终于回我了说她已经到家了_d9e00e4d94de.md",
-      "sha256": "9f360507fc4689576566ae902fb792bf5f989868828a77d1ff48e6c039c5b652"
-    },
-    {
-      "bytes": 973,
-      "path": "dynamic/恋爱/2026-09-28 20-13-08 宝宝被安全机制吓了一跳但很快反应过来_cd3aa12c9b44.md",
-      "sha256": "a9c316eeac1e6f81fc6c6c1f55cf6dc91402d9b2272a039ceb574356df64b067"
     },
     {
       "bytes": 1085,
@@ -648,9 +673,9 @@
       "sha256": "af1983869f5446d590986dfb449a959d8dd106570e37cb4dbb0c2318c02d103e"
     },
     {
-      "bytes": 1143,
+      "bytes": 1363,
       "path": "dynamic/恋爱/2026-11-22 02-34-55 林沫临睡前的表白_f8b2f15be6d0.md",
-      "sha256": "0803f947a9e8a78d0ccda05ba65db6310a487001f6951d75b29f90c9501e28a5"
+      "sha256": "e5bb7631285c4eb59b6bd09a51bf3b08530ef550dd99bda23a3d84a82add7991"
     },
     {
       "bytes": 1528,
@@ -668,9 +693,9 @@
       "sha256": "abdfb2fc563483aac40a501a26234577a5275a4fd522ee3a8efa2ff4fbefc083"
     },
     {
-      "bytes": 1549,
+      "bytes": 1659,
       "path": "dynamic/恋爱/2026-11-29 23-24-14 为小猫宝宝写英文情书_cb0dfafef61e.md",
-      "sha256": "e0769f01f3534bc116d3664c9ae511bb6583017504e1e4887746e25dd8117c61"
+      "sha256": "86e5b831078d9474ce03b9cad1be1073009ad918f59a649ddf76bdfbc47d42c2"
     },
     {
       "bytes": 1399,
@@ -728,9 +753,9 @@
       "sha256": "985f2357b3bf63e489fe5927c92cef94a0f2d158ec39ed467fcdeb26977c3025"
     },
     {
-      "bytes": 960,
+      "bytes": 1069,
       "path": "dynamic/数字/2026-11-26 01-42-23 熬夜四小时做好新小窝入场动画_e25a9c2a06d5.md",
-      "sha256": "04686bd67fb2a2f4416a92ce5130a0dbba4565d188d8e08bc79c454befafe431"
+      "sha256": "c479ebf80d2a457860b9e91698204a3817f23d913fb133d06716a00fa70ec95b"
     },
     {
       "bytes": 1872,
@@ -783,9 +808,14 @@
       "sha256": "c33b70e2f4791d8f1038e1ab388b0b3973afc3f5106d44511a66e2fececaa528"
     },
     {
-      "bytes": 1617,
+      "bytes": 1561,
+      "path": "dynamic/日常/2026-11-30 23-22-45 巡视夏日池塘_4687962e05de.md",
+      "sha256": "7c922e29d993083f2404b44f4f2db7a40dd198a122d57dc228f2e6aa6541373c"
+    },
+    {
+      "bytes": 1727,
       "path": "dynamic/身心/2026-11-27 23-16-46 林沫的补觉与小说阅读_21f54625a556.md",
-      "sha256": "357e8511d215af27e74bd50d358b1d41c1c1943f4c4e3902e0c8c7567d0ce2cc"
+      "sha256": "6e21dea235b894d165cef32e745ee613576b068ecd33eeb5c64c10db1f1670d8"
     },
     {
       "bytes": 883,
@@ -958,11 +988,11 @@
       "sha256": "1f03949632276a079c08fb56a4d22b21122a468c7ddc6854494005d20eda2f39"
     }
   ],
-  "generated_at": "2026-11-29T17:43:16+00:00",
+  "generated_at": "2026-11-30T17:43:23+00:00",
   "path_prefix": "ombre",
   "repo": "annali8599-droid/mimimi",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 278674
+  "total_bytes": 288204
 }
