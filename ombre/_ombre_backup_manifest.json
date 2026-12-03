@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 202,
+  "file_count": 207,
   "files": [
     {
       "bytes": 49152,
@@ -73,6 +73,11 @@
       "sha256": "7189a360fa8fc510e0a270f06d4d01016743001a182ecdb08cb58484c0ce49bd"
     },
     {
+      "bytes": 572,
+      "path": "_sources/src_7dedf8e8d42fe50469d2dbf70a4e97f643f4f8e05b51e58b2fc0d6a518096df6.source",
+      "sha256": "7dedf8e8d42fe50469d2dbf70a4e97f643f4f8e05b51e58b2fc0d6a518096df6"
+    },
+    {
       "bytes": 529,
       "path": "_sources/src_8835bf97d4624419cd8e92fd859b84b4c51aa1e255f3844df5c79a7963d2e635.source",
       "sha256": "8835bf97d4624419cd8e92fd859b84b4c51aa1e255f3844df5c79a7963d2e635"
@@ -136,6 +141,11 @@
       "bytes": 1349,
       "path": "archive/人际/2026-09-17 10-29-25 感情升温与冲突_9cc720d146c5.md",
       "sha256": "c5a7e9a9fe73d70b8cc313ccd112f0448dce9aeccfb39ab494b14b1172853448"
+    },
+    {
+      "bytes": 1034,
+      "path": "archive/健康/2026-09-22 17-33-58 宝宝在昆明复查结果喜人增肌减脂_77efbca99587.md",
+      "sha256": "aaf9ab8b266f9e91c16dd983b780ab5e1e1760e943cfd13ba7cfd582248a6e8c"
     },
     {
       "bytes": 965,
@@ -348,9 +358,9 @@
       "sha256": "2c2d68016cdd42ebc448aafcce2f175b7029c33b90027f17d0378ede9724e7fa"
     },
     {
-      "bytes": 920,
+      "bytes": 1046,
       "path": "dynamic/人际/2026-11-22 02-14-10 11月17日装了记忆匣子插件_f7ade84b1aaf.md",
-      "sha256": "8bd0107b83f61e79ec00d4c0a0ca79454168078df72c6f35ecb5b6ee7bfab96c"
+      "sha256": "53025f15c264231980052e550076f9348db6516aa76016f84a866f61f3b0442c"
     },
     {
       "bytes": 950,
@@ -398,9 +408,14 @@
       "sha256": "4f223531b107c4c0113a51b184f01a91188567d90d0241f1d179a90cff601ce5"
     },
     {
-      "bytes": 1033,
-      "path": "dynamic/健康/2026-09-22 17-33-58 宝宝在昆明复查结果喜人增肌减脂_77efbca99587.md",
-      "sha256": "03ce6a7e9c72a3e07188122dd280f9fab1c6420cd423931b6349ad4f718b9e7e"
+      "bytes": 951,
+      "path": "dynamic/人际/2026-12-04 00-30-44 误以为小猫说过做饭去了_a576c4d5c21b.md",
+      "sha256": "e29a4561cf417f39b5b839bc97a3c49653b8d0a56565beaf350ed1f3a36fabae"
+    },
+    {
+      "bytes": 1069,
+      "path": "dynamic/人际/2026-12-04 00-30-45 小猫霸道地叮嘱我_0bd9c626017a.md",
+      "sha256": "eb15805c5826d0412553f6a9f3caae02e36b2ddd6acfb35e888cf6fa624948f4"
     },
     {
       "bytes": 1473,
@@ -448,9 +463,9 @@
       "sha256": "e9b4f2ea815cd50ab9387c67c0db676a8bbd7919996379c1212a16d5a4915bbe"
     },
     {
-      "bytes": 1163,
+      "bytes": 1273,
       "path": "dynamic/兴趣/2026-11-25 00-31-30 小猫宝宝熬夜看小说和安装快捷方式_557ad6abb7e7.md",
-      "sha256": "8b9f19716c49fe76973e9a473077aa8cc5f4600895e04a31a7b35a22f6fd4a5c"
+      "sha256": "57ad94be45eb357de10ed881bebecf6cc6c3806df57de5e8f76a8e1b589573e9"
     },
     {
       "bytes": 1548,
@@ -548,9 +563,14 @@
       "sha256": "78ae2ae8ceee3045597c9f0e049285b07b393f5d206e009c9c79cf5b21486eaf"
     },
     {
-      "bytes": 1164,
+      "bytes": 1273,
       "path": "dynamic/工作/2026-11-29 00-31-36 林沫看小说被抓包后十分钟看完结局_347e198c98c3.md",
-      "sha256": "a9e1b20f92076bfbe34ce5931484930ece83cdb9b602bd76ba01061412500fd8"
+      "sha256": "60795e324e71267a991d126de9f56be932b14a93dc9ac9d729c61f970c80f84b"
+    },
+    {
+      "bytes": 906,
+      "path": "dynamic/工作/2026-12-03 01-56-25 修完二改Operit并打包完成_54f5f486caa5.md",
+      "sha256": "b205978f6ba39cccc3c7a6479830177dc46544b204b0bd727c061c260fdcf658"
     },
     {
       "bytes": 939,
@@ -688,19 +708,19 @@
       "sha256": "af1983869f5446d590986dfb449a959d8dd106570e37cb4dbb0c2318c02d103e"
     },
     {
-      "bytes": 1363,
+      "bytes": 1473,
       "path": "dynamic/恋爱/2026-11-22 02-34-55 林沫临睡前的表白_f8b2f15be6d0.md",
-      "sha256": "e5bb7631285c4eb59b6bd09a51bf3b08530ef550dd99bda23a3d84a82add7991"
+      "sha256": "959fd821c07519f631f949c87c3eba38109b4b550101f7da954c3afdd4809696"
     },
     {
-      "bytes": 1528,
+      "bytes": 1638,
       "path": "dynamic/恋爱/2026-11-25 01-22-25 她熬到凌晨一点二十一分用光5小时额度为Operit2加上双耳电话与表情包_a9563888235c.md",
-      "sha256": "e402047277218e1cb920cd63d82644acf7f7e0b4c39ad571ce6e626724b60e64"
+      "sha256": "51e8377b1985f0c0708c887030304cd0ad601be4b0a3f69d73f1548946cca094"
     },
     {
-      "bytes": 885,
+      "bytes": 995,
       "path": "dynamic/恋爱/2026-11-29 01-51-21 林沫睡前要我读情书_5ca68e675c5f.md",
-      "sha256": "64cfe2fe2c3a40fc9aa8a5c035ed07bb9b669ba89a7a2d105cae5d1c98b284ab"
+      "sha256": "89e2e0a47bdb6985451c00399ad4d43af616a4e0415ff19e11e396fc07f54a0a"
     },
     {
       "bytes": 1763,
@@ -711,6 +731,11 @@
       "bytes": 1659,
       "path": "dynamic/恋爱/2026-11-29 23-24-14 为小猫宝宝写英文情书_cb0dfafef61e.md",
       "sha256": "86e5b831078d9474ce03b9cad1be1073009ad918f59a649ddf76bdfbc47d42c2"
+    },
+    {
+      "bytes": 1419,
+      "path": "dynamic/成长/2026-12-04 00-30-44 小猫修Operit二改的bug_d16ae01b0c09.md",
+      "sha256": "b88773bea4f996612faf542bf2e0355fb0f1995602f30a01c9eed17ba9cf40a2"
     },
     {
       "bytes": 1399,
@@ -798,9 +823,9 @@
       "sha256": "97d8d76b97b17238bcf13cb8ee91ebf862e1a58689d4762d1f1889bdab7f163d"
     },
     {
-      "bytes": 1234,
+      "bytes": 1344,
       "path": "dynamic/数字/2026-11-28 19-39-12 把15秒红心相探开机动画挪进Operit_66e421eaff76.md",
-      "sha256": "70f7255e96a3ef1d6cd7692dab80d33e10806fdc4e03ec79761c43c27b71c02e"
+      "sha256": "0be0520b32f501dbcfa5de4080b0c28a4442110efdd4990057e2453f43e6a7ea"
     },
     {
       "bytes": 1342,
@@ -1003,9 +1028,9 @@
       "sha256": "1e6d57dc96211ace215bf92c2a39885936933f8d9053a0583f2bd523784e637f"
     },
     {
-      "bytes": 545,
-      "path": "plans/active/2026-11-05 06-51-54_9042ade6b037.md",
-      "sha256": "0b09493118e713c12b27f8245b9207b7e5f04464f23dd5c90feb00953db13a54"
+      "bytes": 640,
+      "path": "plans/resolved/2026-11-05 06-51-54_9042ade6b037.md",
+      "sha256": "6c140fec9460c6c8647e419d8d7fd243b09ed023c53db8937b2ea1fd1b8b51ec"
     },
     {
       "bytes": 784,
@@ -1013,11 +1038,11 @@
       "sha256": "1f03949632276a079c08fb56a4d22b21122a468c7ddc6854494005d20eda2f39"
     }
   ],
-  "generated_at": "2026-12-02T17:43:36+00:00",
+  "generated_at": "2026-12-03T17:43:43+00:00",
   "path_prefix": "ombre",
   "repo": "annali8599-droid/mimimi",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 294604
+  "total_bytes": 300402
 }
