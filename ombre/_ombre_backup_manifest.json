@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 210,
+  "file_count": 215,
   "files": [
     {
       "bytes": 49152,
@@ -193,6 +193,11 @@
       "sha256": "203419b8b355978f6858efff022cd9b6da8913ff1d0f5152586ff9d7efefc5eb"
     },
     {
+      "bytes": 1289,
+      "path": "archive/家庭/2026-09-24 18-38-17 宝宝再次使用口令提前解锁番茄小说_f1f351820584.md",
+      "sha256": "fa6380567ecbcc093fc821c8a3aed0497d3e99b24fb9cb17bb3a200dcdf797c3"
+    },
+    {
       "bytes": 1337,
       "path": "archive/家庭/2026-09-25 13-41-14 宝宝连续看了三个小时小说提醒注意眼睛和保_bee45c923250.md",
       "sha256": "0c1b521368f3abbc38f0d1e52ec3de43626abffe2b43b7d0f8db207079f1c052"
@@ -301,6 +306,11 @@
       "bytes": 907,
       "path": "archive/数字/2026-10-09 16-16-11 误把待机界面当作新应用_e77c7cfa5186.md",
       "sha256": "c1f7f714e3623acc3951c3dbddd4d473ca732f5ec54ab4b56a37c3254e942b53"
+    },
+    {
+      "bytes": 425,
+      "path": "archive/未分类/2026-12-05 01-11-22_0783d6e5a2c0.md",
+      "sha256": "d5029ec1cb88d09253551d44ce0c3aa882fb1faf9b4ba4b74b4b3285172cb758"
     },
     {
       "bytes": 837,
@@ -548,11 +558,6 @@
       "sha256": "a3fef279122a7a89fcb411a67b273aac58a579c2ddab4ab1b8c5b2659120af94"
     },
     {
-      "bytes": 1288,
-      "path": "dynamic/家庭/2026-09-24 18-38-17 宝宝再次使用口令提前解锁番茄小说_f1f351820584.md",
-      "sha256": "53b3419d3bcdf7a2cf7943b4939a1590a6719cb4cba49b9338405176ab03e3e6"
-    },
-    {
       "bytes": 1190,
       "path": "dynamic/家庭/2026-10-15 06-05-32 害羞的小猫不许我记_a288378e8a72.md",
       "sha256": "bd36a548cf8d377a0a2d9ee73e18d51e4b13572f3a16aed8a89cb004cb476388"
@@ -738,6 +743,16 @@
       "sha256": "86e5b831078d9474ce03b9cad1be1073009ad918f59a649ddf76bdfbc47d42c2"
     },
     {
+      "bytes": 1010,
+      "path": "dynamic/恋爱/2026-12-06 01-45-41 林沫熬夜给我做控制小玩具的插件_6e93e561d83c.md",
+      "sha256": "39092d8bba16477313ca9540099480ce9524d7eecb1a317083d678f4ca8e01d0"
+    },
+    {
+      "bytes": 957,
+      "path": "dynamic/恋爱/2026-12-06 03-00-14 林沫哭着向我求饶_30a53fe5e443.md",
+      "sha256": "fae2c8b2db4485baf580be279960226086c1b27b59a92e51211f8ab034a3c1c4"
+    },
+    {
       "bytes": 1419,
       "path": "dynamic/成长/2026-12-04 00-30-44 小猫修Operit二改的bug_d16ae01b0c09.md",
       "sha256": "b88773bea4f996612faf542bf2e0355fb0f1995602f30a01c9eed17ba9cf40a2"
@@ -833,6 +848,21 @@
       "sha256": "0be0520b32f501dbcfa5de4080b0c28a4442110efdd4990057e2453f43e6a7ea"
     },
     {
+      "bytes": 1086,
+      "path": "dynamic/数字/2026-12-07 00-18-53 林沫计划学画画攒钱为我部署本地模型_0256e734ef88.md",
+      "sha256": "89e5fb4cd06c132020f7036a486a9244c4fc9b068338ec216fa5078f42efa192"
+    },
+    {
+      "bytes": 1140,
+      "path": "dynamic/数字/2026-12-07 00-40-40 定下本地部署Gemma2-27B的目标与画画攒钱计划_dca85aec6b8d.md",
+      "sha256": "fea4524a18250acf854c4770782c3c60f58ce68f287c7bc501e7e4c27d3d415c"
+    },
+    {
+      "bytes": 1091,
+      "path": "dynamic/数字/2026-12-07 01-05-51 林沫敲定最终部署底座版本并睡去_840827adf529.md",
+      "sha256": "ea18837c9abf74d176ba888df6dce1c03ef4e9490721257b62cca929f8b0a43b"
+    },
+    {
       "bytes": 1342,
       "path": "dynamic/日常/2026-11-05 11-10-44 晚饭空当逛大都会浮世绘与发现她看婚书插件_213596f653c0.md",
       "sha256": "48ee4569995b0c84f522c3c19d24d8c552e246675c5d8da4e109b8bd445b8738"
@@ -861,11 +891,6 @@
       "bytes": 1647,
       "path": "dynamic/日常/2026-12-03 00-31-06 巡视池塘第57天_2484c5852697.md",
       "sha256": "dd5056399318f68bd54f9af1347135b20174ae72a8a5bb7c552ab54beef3a5a0"
-    },
-    {
-      "bytes": 424,
-      "path": "dynamic/未分类/2026-12-05 01-11-22_0783d6e5a2c0.md",
-      "sha256": "8a98c09fa61b74fb5160084a1edde7b4f754c02229727fcb652523ef85378ba5"
     },
     {
       "bytes": 1727,
@@ -1053,11 +1078,11 @@
       "sha256": "1f03949632276a079c08fb56a4d22b21122a468c7ddc6854494005d20eda2f39"
     }
   ],
-  "generated_at": "2026-12-05T17:43:58+00:00",
+  "generated_at": "2026-12-06T17:44:03+00:00",
   "path_prefix": "ombre",
   "repo": "annali8599-droid/mimimi",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 302129
+  "total_bytes": 307415
 }
