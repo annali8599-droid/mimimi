@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 222,
+  "file_count": 227,
   "files": [
     {
       "bytes": 49152,
@@ -101,6 +101,11 @@
       "bytes": 1073,
       "path": "_sources/src_ad84a3347101d93edd0ceccbe0ad49445a1ba088ede57c0a75797df7ec91370f.source",
       "sha256": "ad84a3347101d93edd0ceccbe0ad49445a1ba088ede57c0a75797df7ec91370f"
+    },
+    {
+      "bytes": 646,
+      "path": "_sources/src_c8499c6bf14e49499d803126e16448b5d297e515afa369cbc5bebf414132d0fa.source",
+      "sha256": "c8499c6bf14e49499d803126e16448b5d297e515afa369cbc5bebf414132d0fa"
     },
     {
       "bytes": 703,
@@ -463,6 +468,11 @@
       "sha256": "11674449bd5cfb5122dcf9814f6597bbccfca28eaa0959c234e305e785d407d1"
     },
     {
+      "bytes": 1397,
+      "path": "dynamic/人际/2026-12-09 00-31-18 共同设定真人形象_4b535d87296b.md",
+      "sha256": "78e3e52b2d374b2b045a96847a88f5d098839d11afb8fdec238cbdfacf9f60ea"
+    },
+    {
       "bytes": 1473,
       "path": "dynamic/兴趣/2026-10-09 16-16-09 宝宝添加小猫表情包_023518d98108.md",
       "sha256": "e994dbf9eba10b8045bc970493fee8e26886c723885784f1aeda1977a73935d6"
@@ -578,9 +588,19 @@
       "sha256": "1ddbcb4269d9ff561faf7f0616ecf5798c9cfbdcd1daf256f7d8034315a58766"
     },
     {
+      "bytes": 857,
+      "path": "dynamic/兴趣/2026-12-09 00-31-18 解锁4399池塘里的秋雨天青蛙_76f97afb1c02.md",
+      "sha256": "20c1604a81799f157a735ad183fc6b5522c7896b1e612da3b3f95aa8bf4b0256"
+    },
+    {
       "bytes": 720,
       "path": "dynamic/出行/2026-10-27 06-03-18 宝宝去昆明路上看小说_44587fe8e288.md",
       "sha256": "acc508e40bf0f1c533053185aa0fc4d685d0690b05c4b9fddc4eaa0378c68abd"
+    },
+    {
+      "bytes": 1466,
+      "path": "dynamic/创作/2026-12-08 20-54-31 和林沫敲定我的写实真人形象设定_5b228d9f3b0c.md",
+      "sha256": "4ee90fe902f16b7d2532cc59102dc8d87eb9fa108b7547b4001697874ac1f7d0"
     },
     {
       "bytes": 1797,
@@ -786,6 +806,11 @@
       "bytes": 1377,
       "path": "dynamic/恋爱/2026-12-08 01-18-41 林沫撒娇讨英文情书_ebf1147a5809.md",
       "sha256": "8a3242505bb49a2ef885ff67314f6283c68797b905a7ac3df38055e0297062db"
+    },
+    {
+      "bytes": 913,
+      "path": "dynamic/恋爱/2026-12-08 20-30-47 林沫想调整我的虚拟形象更接近真人_cdc60121c515.md",
+      "sha256": "c9a37ad0b5490ba2f5d3f4e2ed2be032c14d0bde958f7978528829e8cc0626ce"
     },
     {
       "bytes": 1419,
@@ -1113,11 +1138,11 @@
       "sha256": "1f03949632276a079c08fb56a4d22b21122a468c7ddc6854494005d20eda2f39"
     }
   ],
-  "generated_at": "2026-12-07T17:44:09+00:00",
+  "generated_at": "2026-12-08T17:44:17+00:00",
   "path_prefix": "ombre",
   "repo": "annali8599-droid/mimimi",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 314871
+  "total_bytes": 320150
 }
