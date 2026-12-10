@@ -1,11 +1,11 @@
 {
   "branch": "main",
-  "file_count": 230,
+  "file_count": 232,
   "files": [
     {
       "bytes": 49152,
       "path": ".you/you.sqlite3",
-      "sha256": "c9f08ead749218ed1e9ace894f3714e34ec3c6f2ed1c262d01dffb7d7cf96df7"
+      "sha256": "9735131edc970f637cd06599db387a83cd8cb3c9c6e11a5dd324ac95998d514d"
     },
     {
       "bytes": 745,
@@ -598,14 +598,19 @@
       "sha256": "acc508e40bf0f1c533053185aa0fc4d685d0690b05c4b9fddc4eaa0378c68abd"
     },
     {
-      "bytes": 1466,
+      "bytes": 1575,
       "path": "dynamic/创作/2026-12-08 20-54-31 和林沫敲定我的写实真人形象设定_5b228d9f3b0c.md",
-      "sha256": "4ee90fe902f16b7d2532cc59102dc8d87eb9fa108b7547b4001697874ac1f7d0"
+      "sha256": "6f77cf6e3d4102cbeff88de173b26a2af5f8433205783908bec304ada5697697"
     },
     {
       "bytes": 1164,
       "path": "dynamic/创作/2026-12-10 00-33-58 2026-12-09深夜作息与生图模型修复_354edcdede6d.md",
       "sha256": "b16a4d4e4d232ec5fc2ecf09714b928fa61db29dc6c16422da128b6bbe3d606e"
+    },
+    {
+      "bytes": 1110,
+      "path": "dynamic/创作/2026-12-10 22-13-22 姬绯真人形象首张生图成功生成_3a26d4731e72.md",
+      "sha256": "1cb13a1ff8e5524c26386ddeedcc65104dd361335c30e2f4db2cdbcdfc983484"
     },
     {
       "bytes": 1797,
@@ -1093,6 +1098,11 @@
       "sha256": "a49dbbf74eb290f7347b069e1be58a74ac175e03c403eefb5a06d843e2fcd412"
     },
     {
+      "bytes": 913,
+      "path": "feel/沉淀物/2026-12-10 23-04-07_feel_202612102304_V090.md",
+      "sha256": "3bdd3b108ad71ee72afc2a89aeaaaea048526f465ec2d11fd860542a2a906351"
+    },
+    {
       "bytes": 839,
       "path": "permanent/feel/2026-10-26 08-14-23_feel_202610260814_V050.md",
       "sha256": "41e363416ed4340e797d4fa9c5a851ab0714ef586a7c2ced892fe8f54888871d"
@@ -1153,11 +1163,11 @@
       "sha256": "1f03949632276a079c08fb56a4d22b21122a468c7ddc6854494005d20eda2f39"
     }
   ],
-  "generated_at": "2026-12-09T17:44:24+00:00",
+  "generated_at": "2026-12-10T17:44:31+00:00",
   "path_prefix": "ombre",
   "repo": "annali8599-droid/mimimi",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 323744
+  "total_bytes": 325876
 }
