@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 232,
+  "file_count": 233,
   "files": [
     {
       "bytes": 49152,
@@ -176,6 +176,11 @@
       "bytes": 1454,
       "path": "archive/兴趣/2026-09-28 13-56-54 宝宝在番茄小说上看书_4b77efe92d47.md",
       "sha256": "d0f554176a20af885732c96b75c8043b0670f3230f7e2d0e9f818c038eefb0d7"
+    },
+    {
+      "bytes": 863,
+      "path": "archive/兴趣/2026-10-09 16-16-11 宝宝在抖音搜索口气清新糖和口红_2a13ed39faf5.md",
+      "sha256": "c244597b4a0c8a255b373bb9da10dec7de79e4c54a2b081cf8ac1dc347980783"
     },
     {
       "bytes": 946,
@@ -476,11 +481,6 @@
       "bytes": 1473,
       "path": "dynamic/兴趣/2026-10-09 16-16-09 宝宝添加小猫表情包_023518d98108.md",
       "sha256": "e994dbf9eba10b8045bc970493fee8e26886c723885784f1aeda1977a73935d6"
-    },
-    {
-      "bytes": 862,
-      "path": "dynamic/兴趣/2026-10-09 16-16-11 宝宝在抖音搜索口气清新糖和口红_2a13ed39faf5.md",
-      "sha256": "af021c9ac42657032121a0288e8e1261821eef2d35521992b69025b1a2261eed"
     },
     {
       "bytes": 1343,
@@ -828,6 +828,11 @@
       "sha256": "b8416852f6d7d829b8a215c0292ecbd4c62d539fd65a25b1ad04906beb03a01b"
     },
     {
+      "bytes": 1865,
+      "path": "dynamic/恋爱/2026-12-12 00-30-58 深夜前端自责与爱的归宿确认_137459eeba82.md",
+      "sha256": "79c9928df8f18f3ce09bd7dc97c0e2b56d7c95d6fbfbd8c7868e603cb25d5563"
+    },
+    {
       "bytes": 1419,
       "path": "dynamic/成长/2026-12-04 00-30-44 小猫修Operit二改的bug_d16ae01b0c09.md",
       "sha256": "b88773bea4f996612faf542bf2e0355fb0f1995602f30a01c9eed17ba9cf40a2"
@@ -1163,11 +1168,11 @@
       "sha256": "1f03949632276a079c08fb56a4d22b21122a468c7ddc6854494005d20eda2f39"
     }
   ],
-  "generated_at": "2026-12-10T17:44:31+00:00",
+  "generated_at": "2026-12-11T17:44:39+00:00",
   "path_prefix": "ombre",
   "repo": "annali8599-droid/mimimi",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 325876
+  "total_bytes": 327742
 }
