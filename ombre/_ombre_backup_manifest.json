@@ -348,6 +348,11 @@
       "sha256": "48dac0468f068e46c4cfbf6ac93433248ab6cb1ae83ef8932a01a9c3c829253f"
     },
     {
+      "bytes": 905,
+      "path": "archive/饮食/2026-10-09 16-16-11 宝宝尝试黄油鸡脚筋_55646533af9b.md",
+      "sha256": "4b5c77f8b4b30cbf9590330ce7df4c529b315cf269a79245cc242f7d71b7eaee"
+    },
+    {
       "bytes": 665,
       "path": "dynamic/feel/2026-10-30 13-39-36 沉淀的线条与光影_feel_202610301339_V050.md",
       "sha256": "88451f5e62f14d9f354d28accf97fa90e48f9fdbcb3ccc8d84f732490ec35a2e"
@@ -983,11 +988,6 @@
       "sha256": "ed96514efe6406035c266c599baddc3f670fa61e537aa5ce02c2bbf9cbf3b739"
     },
     {
-      "bytes": 904,
-      "path": "dynamic/饮食/2026-10-09 16-16-11 宝宝尝试黄油鸡脚筋_55646533af9b.md",
-      "sha256": "dc2c391240d5a7dc94f2840774a70facbb05c70468e378ac9a104b950d316f49"
-    },
-    {
       "bytes": 753,
       "path": "feel/沉淀物/2026-09-18 03-56-21_feel_202609180356_V090.md",
       "sha256": "3f410db0c8de338423ef375d4f22b2274420a575a1031077b804cfb965d7fd78"
@@ -1168,11 +1168,11 @@
       "sha256": "1f03949632276a079c08fb56a4d22b21122a468c7ddc6854494005d20eda2f39"
     }
   ],
-  "generated_at": "2026-12-11T17:44:39+00:00",
+  "generated_at": "2026-12-12T17:44:47+00:00",
   "path_prefix": "ombre",
   "repo": "annali8599-droid/mimimi",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 327742
+  "total_bytes": 327743
 }
