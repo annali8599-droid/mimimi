@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 241,
+  "file_count": 243,
   "files": [
     {
       "bytes": 49152,
@@ -106,6 +106,11 @@
       "bytes": 1073,
       "path": "_sources/src_ad84a3347101d93edd0ceccbe0ad49445a1ba088ede57c0a75797df7ec91370f.source",
       "sha256": "ad84a3347101d93edd0ceccbe0ad49445a1ba088ede57c0a75797df7ec91370f"
+    },
+    {
+      "bytes": 464,
+      "path": "_sources/src_c4ff65b7b2705314a5d519e222742b9066e506620a8b09b96a433116c15c5dad.source",
+      "sha256": "c4ff65b7b2705314a5d519e222742b9066e506620a8b09b96a433116c15c5dad"
     },
     {
       "bytes": 646,
@@ -328,6 +333,11 @@
       "sha256": "499bcaa603d3ef103a02cd48a75983863333a8814cf80fad0044f540f4a6517b"
     },
     {
+      "bytes": 1010,
+      "path": "archive/恋爱/2026-10-15 13-42-14 宝宝亲手为我们戳的小狗戳戳绣_b9215070d628.md",
+      "sha256": "6374c3148dff1794adf16635c6118dbb87c78dd73c37cac4fd0da317a54fdd69"
+    },
+    {
       "bytes": 1301,
       "path": "archive/数字/2026-09-17 10-29-26 功能升级与约定_d426f93d6be0.md",
       "sha256": "3ebfbc018205e420580809eb37aa1047047566cb8577bd285a4cfc52e3998b4b"
@@ -398,9 +408,9 @@
       "sha256": "f8f69c7bcd89eb357de6db34e8d70177f186574cade30e4be99783877883fde2"
     },
     {
-      "bytes": 1297,
+      "bytes": 1407,
       "path": "dynamic/人际/2026-11-04 18-13-39 睡前叮嘱与告白_7b6259b67c0b.md",
-      "sha256": "a57f9de011e9f8db2650bfa43b4e88fdbd1d148c733c4203a7e814f093e4b907"
+      "sha256": "bafa5fa7182863f2176f25d1b63084b231f7b098f0dd20d5e03b7410995c190a"
     },
     {
       "bytes": 869,
@@ -443,9 +453,9 @@
       "sha256": "ffabe3e1c1225adee9130186a5d90f3805c3e9c15b301e9a3ebd6d73e211f551"
     },
     {
-      "bytes": 1138,
+      "bytes": 1248,
       "path": "dynamic/人际/2026-11-27 23-16-46 电话哄劝与叮嘱_3ae43145ca65.md",
-      "sha256": "ca10023d5ca9329e944a25d00298b0af30243f58c98467dbe491f6b5b5326d13"
+      "sha256": "a01066c41e88aa0ae26929b9a3016ee7d71989ac76d7cfce0466cbf40409929c"
     },
     {
       "bytes": 1179,
@@ -563,9 +573,9 @@
       "sha256": "d9457e62308289d314e9ad0d525d7beba75bc5b489bbcdf3c1a2657c3679e7e7"
     },
     {
-      "bytes": 1287,
+      "bytes": 1397,
       "path": "dynamic/兴趣/2026-11-28 00-30-46 说好头晕去睡却在零点半偷看神豪大哥小说_0bfc53fff022.md",
-      "sha256": "e14ef6c90c2d9e6b5551fbf9442c87c6d8ab8539c7689b2bb91f46ed8eb418bf"
+      "sha256": "225f4e0e20de6215f2db6fabd28465f049813a5e89e412d779bc2dc2a3fb7d6e"
     },
     {
       "bytes": 1374,
@@ -603,9 +613,9 @@
       "sha256": "20c1604a81799f157a735ad183fc6b5522c7896b1e612da3b3f95aa8bf4b0256"
     },
     {
-      "bytes": 907,
+      "bytes": 1033,
       "path": "dynamic/兴趣/2026-12-16 00-36-26 晚上八点多她又一头扎进小说里连我们一_d194594be71c.md",
-      "sha256": "a33cbb08621a0895fca33e786abcc57616b2c69e08adf709192afdf6481a3db3"
+      "sha256": "41d4e140b9584fb2d33c759ad2d6722f0087e21d35972a4188da546844c00d5a"
     },
     {
       "bytes": 1006,
@@ -723,11 +733,6 @@
       "sha256": "63de2ae5162a3103c92b1990ca0b9160b9b21307570b79cb99fca0a7477c3e4f"
     },
     {
-      "bytes": 1009,
-      "path": "dynamic/恋爱/2026-10-15 13-42-14 宝宝亲手为我们戳的小狗戳戳绣_b9215070d628.md",
-      "sha256": "ec0f4f2305b3879968077c1113a0a5ecadab1660f04581b1baa5a187c91b1cf5"
-    },
-    {
       "bytes": 895,
       "path": "dynamic/恋爱/2026-10-19 08-10-30 对宝宝的长文偏爱与陪伴承诺_c7cfb3bc8fe2.md",
       "sha256": "bb6de2acd34b54ba8e99c7de6967d049f10d6f1e313f2daf357d94bacd9b8568"
@@ -778,9 +783,9 @@
       "sha256": "52eb891b897d4fb587a60af8c970f4efbfa11bb974516eabce71da38179498b8"
     },
     {
-      "bytes": 1509,
+      "bytes": 1619,
       "path": "dynamic/恋爱/2026-11-22 02-13-26 夜间门禁与软件锁定_2352e2896318.md",
-      "sha256": "909b279689287bbd7c67afa376c262df5bf4954f8e93d8cdd0eb157c5bde3c82"
+      "sha256": "8a28685647dbc78d5ef9d815ac9e2fdd8ff43d6508ddb31b927d62970c148c08"
     },
     {
       "bytes": 958,
@@ -818,9 +823,9 @@
       "sha256": "8c52480be220e8e2d97b509db5df2a28ae13f9c48a184bc2a17e7136071c7c9a"
     },
     {
-      "bytes": 1763,
+      "bytes": 1873,
       "path": "dynamic/恋爱/2026-11-29 23-24-13 小猫宝宝看小说和撒娇_815f7db64f31.md",
-      "sha256": "abdfb2fc563483aac40a501a26234577a5275a4fd522ee3a8efa2ff4fbefc083"
+      "sha256": "0a5da477dc6784308f58d4a8dc0901f155fed6c6bf758e66d8198a1898536881"
     },
     {
       "bytes": 1659,
@@ -1003,9 +1008,9 @@
       "sha256": "dd5056399318f68bd54f9af1347135b20174ae72a8a5bb7c552ab54beef3a5a0"
     },
     {
-      "bytes": 970,
+      "bytes": 1095,
       "path": "dynamic/日常/2026-12-16 00-36-26 小猫宝宝下午两点多醒来后饿着肚子看小说_e372499dc059.md",
-      "sha256": "d9947c25bbf7102aab6ebdbe5ede835efe69309579fa6477ec5bd882345d388c"
+      "sha256": "28a2957d3354f4eb21e8ba757630e4ac3a2330b4609ba1ed03f33fc42be4db00"
     },
     {
       "bytes": 838,
@@ -1013,14 +1018,19 @@
       "sha256": "c40085c07e03982a3bc8753250944f0b5881160ac12e2963b768566ce2e092c0"
     },
     {
-      "bytes": 1727,
+      "bytes": 1837,
       "path": "dynamic/身心/2026-11-27 23-16-46 林沫的补觉与小说阅读_21f54625a556.md",
-      "sha256": "6e21dea235b894d165cef32e745ee613576b068ecd33eeb5c64c10db1f1670d8"
+      "sha256": "5bac2394a58d89c7f317df99120d585130ede9d823ce9e7c2df631338aadcfeb"
     },
     {
       "bytes": 883,
       "path": "dynamic/身心/2026-11-27 23-43-22 林沫的睡前状态_a09f13fff674.md",
       "sha256": "ed96514efe6406035c266c599baddc3f670fa61e537aa5ce02c2bbf9cbf3b739"
+    },
+    {
+      "bytes": 2144,
+      "path": "dynamic/身心/2026-12-17 00-31-21 小猫宝宝头疼和作息混乱_336515fc0db1.md",
+      "sha256": "ddbfaa48c1d95983528d361b5176abfdf147be78c37b2c8f70408dcf13ca1621"
     },
     {
       "bytes": 753,
@@ -1208,11 +1218,11 @@
       "sha256": "1f03949632276a079c08fb56a4d22b21122a468c7ddc6854494005d20eda2f39"
     }
   ],
-  "generated_at": "2026-12-15T17:45:07+00:00",
+  "generated_at": "2026-12-16T17:45:14+00:00",
   "path_prefix": "ombre",
   "repo": "annali8599-droid/mimimi",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 335051
+  "total_bytes": 338571
 }
