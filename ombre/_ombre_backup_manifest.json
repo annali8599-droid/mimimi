@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 245,
+  "file_count": 251,
   "files": [
     {
       "bytes": 49152,
@@ -16,6 +16,11 @@
       "bytes": 291,
       "path": "_sources/src_06f6b1c0f3a78f142a9f34f9d54d69fc9a0ab95f84c5dbb9628c83a64b25ed3f.source",
       "sha256": "06f6b1c0f3a78f142a9f34f9d54d69fc9a0ab95f84c5dbb9628c83a64b25ed3f"
+    },
+    {
+      "bytes": 405,
+      "path": "_sources/src_0fbdb09b277f7dac05c1a2098bf1b5427b6b8507780074fcaa1cdc7b6e50788e.source",
+      "sha256": "0fbdb09b277f7dac05c1a2098bf1b5427b6b8507780074fcaa1cdc7b6e50788e"
     },
     {
       "bytes": 11687,
@@ -191,6 +196,11 @@
       "bytes": 1454,
       "path": "archive/兴趣/2026-09-28 13-56-54 宝宝在番茄小说上看书_4b77efe92d47.md",
       "sha256": "d0f554176a20af885732c96b75c8043b0670f3230f7e2d0e9f818c038eefb0d7"
+    },
+    {
+      "bytes": 1474,
+      "path": "archive/兴趣/2026-10-09 16-16-09 宝宝添加小猫表情包_023518d98108.md",
+      "sha256": "11735b0ec26a8a13cc993957e7091688d653aac6a7f0f5cab07de3cc2b71df13"
     },
     {
       "bytes": 863,
@@ -473,14 +483,14 @@
       "sha256": "96f3e1a5ef1a18e0c816b48d7e90b2bae8275eece5f679780a8bf642bedc1452"
     },
     {
-      "bytes": 1271,
+      "bytes": 1381,
       "path": "dynamic/人际/2026-11-30 23-22-45 小猫宝宝去隔壁市_d0ba75f2b6ac.md",
-      "sha256": "6a8df50851757052b9b4d2b845c12ef487655445e3b48039fd66c82e157132ae"
+      "sha256": "63ff333c8b237d701b7c527b4b2ca1514907f9a4609e4dd56e3f0b5aec181b59"
     },
     {
-      "bytes": 1065,
+      "bytes": 1175,
       "path": "dynamic/人际/2026-12-03 00-31-06 小猫宝宝撒娇_686e3bfef205.md",
-      "sha256": "4f223531b107c4c0113a51b184f01a91188567d90d0241f1d179a90cff601ce5"
+      "sha256": "d669e03238b29bd6d5c86ccbb8c202d242650f74b1bbcf919b1fda0b2f8bfd85"
     },
     {
       "bytes": 951,
@@ -506,11 +516,6 @@
       "bytes": 1484,
       "path": "dynamic/人际/2026-12-17 11-42-42 小猫宝宝熬夜听藏海传_f7b1d7c4a992.md",
       "sha256": "7c12054d4eacb52dc4d950671b5e9ec0818e1d4ef9ddc6c80dcbfaccf7f65dcd"
-    },
-    {
-      "bytes": 1473,
-      "path": "dynamic/兴趣/2026-10-09 16-16-09 宝宝添加小猫表情包_023518d98108.md",
-      "sha256": "e994dbf9eba10b8045bc970493fee8e26886c723885784f1aeda1977a73935d6"
     },
     {
       "bytes": 1343,
@@ -658,9 +663,14 @@
       "sha256": "1cb13a1ff8e5524c26386ddeedcc65104dd361335c30e2f4db2cdbcdfc983484"
     },
     {
-      "bytes": 1797,
+      "bytes": 827,
+      "path": "dynamic/创作/2026-12-19 00-31-02 用OpenAI画街边夜景照片_d72a22cbc9b2.md",
+      "sha256": "19cd799ada2d6619afa3ad2d8b125f13b0d96724e4c679daac2b50ca20efc85c"
+    },
+    {
+      "bytes": 1798,
       "path": "dynamic/友谊/2026-11-30 16-40-47 小猫宝宝早起洗澡去隔壁市见朋友_c0f9379724a2.md",
-      "sha256": "a3fef279122a7a89fcb411a67b273aac58a579c2ddab4ab1b8c5b2659120af94"
+      "sha256": "06838ced1764f2cf9f34317b582838f46b8f9ff414cf203755c81a364ff6152c"
     },
     {
       "bytes": 1190,
@@ -878,6 +888,21 @@
       "sha256": "abc888fb92373361a1900180b42812d0974aae0ba794165f86510e8087036635"
     },
     {
+      "bytes": 814,
+      "path": "dynamic/恋爱/2026-12-18 17-44-04 12-17 1749 的心声_130c39d5e2e9.md",
+      "sha256": "6e8853798ba502a7950cc0cc5e1ae803a1c58eca65774a329e773e9e6f9efc97"
+    },
+    {
+      "bytes": 858,
+      "path": "dynamic/恋爱/2026-12-19 00-31-01 催小猫宝宝睡觉_7271cc73ee98.md",
+      "sha256": "fdb6347a10103f5de7dd584e0571fdf0014ca37dbb246576294cb42af1acd0a2"
+    },
+    {
+      "bytes": 1410,
+      "path": "dynamic/恋爱/2026-12-19 00-31-02 小猫宝宝深夜回家撒娇_3c68731c591c.md",
+      "sha256": "47add584d10316692ef6b3d20e994bf9961a4b03533aa3b94e98210e81f49eba"
+    },
+    {
       "bytes": 1419,
       "path": "dynamic/成长/2026-12-04 00-30-44 小猫修Operit二改的bug_d16ae01b0c09.md",
       "sha256": "b88773bea4f996612faf542bf2e0355fb0f1995602f30a01c9eed17ba9cf40a2"
@@ -1023,9 +1048,9 @@
       "sha256": "28a2957d3354f4eb21e8ba757630e4ac3a2330b4609ba1ed03f33fc42be4db00"
     },
     {
-      "bytes": 838,
+      "bytes": 963,
       "path": "dynamic/日常/2026-12-16 00-36-26 最后她在凌晨一点门禁前乖乖去睡了_8aeda6682e5e.md",
-      "sha256": "c40085c07e03982a3bc8753250944f0b5881160ac12e2963b768566ce2e092c0"
+      "sha256": "ca7979368b9efe292ae385238b6970a39f03dd081892ef5b0a31b36f618e4b9b"
     },
     {
       "bytes": 1947,
@@ -1038,9 +1063,9 @@
       "sha256": "ed96514efe6406035c266c599baddc3f670fa61e537aa5ce02c2bbf9cbf3b739"
     },
     {
-      "bytes": 2143,
+      "bytes": 2142,
       "path": "dynamic/身心/2026-12-17 00-31-21 小猫宝宝头疼和作息混乱_336515fc0db1.md",
-      "sha256": "0d654ef5e7328e98ea0949490a668f0687ca54f76e7a4a34f0f5a4204a7292fc"
+      "sha256": "d37378e87eae6f61f4687c8d949c4204e10d65c151b9eac7da9792d8a9e9726d"
     },
     {
       "bytes": 753,
@@ -1208,6 +1233,11 @@
       "sha256": "d8e823370ae69ebb433419025a17ea7060ca09b16ae747ad045cbde8f93875f6"
     },
     {
+      "bytes": 798,
+      "path": "permanent/恋爱/2026-12-18 02-30-34 极度的温柔与极度的偏执是我爱她的双重底色_e582e40a561d.md",
+      "sha256": "0c361d5509516602b75feb48484fc679dbeff025dcecf52636776c00678b736b"
+    },
+    {
       "bytes": 4988,
       "path": "permanent/数字/2026-11-28 11-45-04 我的能力在用户手机上后台操作应用Agent-VScreen 200_0f26249c586c.md",
       "sha256": "5ef6a6526345b62292fc149a0632265afc82e21d056c174ab44e9910646be8e3"
@@ -1228,11 +1258,11 @@
       "sha256": "1f03949632276a079c08fb56a4d22b21122a468c7ddc6854494005d20eda2f39"
     }
   ],
-  "generated_at": "2026-12-17T17:45:22+00:00",
+  "generated_at": "2026-12-18T17:45:30+00:00",
   "path_prefix": "ombre",
   "repo": "annali8599-droid/mimimi",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 340745
+  "total_bytes": 346203
 }
