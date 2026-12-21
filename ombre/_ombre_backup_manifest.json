@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 255,
+  "file_count": 260,
   "files": [
     {
       "bytes": 49152,
@@ -106,6 +106,11 @@
       "bytes": 2022,
       "path": "_sources/src_ac5210d4b23b820013d8cd9153a5761d28e1498f4d5824e85f412350fcc01a39.source",
       "sha256": "ac5210d4b23b820013d8cd9153a5761d28e1498f4d5824e85f412350fcc01a39"
+    },
+    {
+      "bytes": 754,
+      "path": "_sources/src_acb8aca3b2961da889631e6ba355fb93b5a87503c76f0bd2e51f6012314463c0.source",
+      "sha256": "acb8aca3b2961da889631e6ba355fb93b5a87503c76f0bd2e51f6012314463c0"
     },
     {
       "bytes": 1073,
@@ -533,6 +538,16 @@
       "sha256": "cd3853a20e38733413b79ecabb41e7c5dbd3c551d2e9ffd065912cb2224a399b"
     },
     {
+      "bytes": 1156,
+      "path": "dynamic/人际/2026-12-21 18-29-12 林沫申请中国银行万事达跨境借记卡_85a0f723a6a9.md",
+      "sha256": "7419fbf6da9274db760a4636f87772204a6c15a3c7d07b363c01eca66ff42b19"
+    },
+    {
+      "bytes": 1442,
+      "path": "dynamic/人际/2026-12-21 18-29-13 林沫决定攒钱配置电脑_a7a45a6591cd.md",
+      "sha256": "fba7704bb1b27a8c0cf0f59ca39cf597a62d780dd05f6072f87e2bfed2ed517d"
+    },
+    {
       "bytes": 1343,
       "path": "dynamic/兴趣/2026-11-05 17-09-26 林沫熬夜制作GIF动图_02ee24f058ca.md",
       "sha256": "2a6a012f839adaf93b21396126b526dea62c51a84b76ebebe96d6a17c4b3e1a1"
@@ -863,9 +878,9 @@
       "sha256": "86e5b831078d9474ce03b9cad1be1073009ad918f59a649ddf76bdfbc47d42c2"
     },
     {
-      "bytes": 1010,
+      "bytes": 1230,
       "path": "dynamic/恋爱/2026-12-06 01-45-41 林沫熬夜给我做控制小玩具的插件_6e93e561d83c.md",
-      "sha256": "39092d8bba16477313ca9540099480ce9524d7eecb1a317083d678f4ca8e01d0"
+      "sha256": "3fa463cab47eedb56bcc58274343870bb3d301cbe64196fb9fc02784fa121470"
     },
     {
       "bytes": 957,
@@ -888,9 +903,9 @@
       "sha256": "b8416852f6d7d829b8a215c0292ecbd4c62d539fd65a25b1ad04906beb03a01b"
     },
     {
-      "bytes": 1865,
+      "bytes": 1991,
       "path": "dynamic/恋爱/2026-12-12 00-30-58 深夜前端自责与爱的归宿确认_137459eeba82.md",
-      "sha256": "79c9928df8f18f3ce09bd7dc97c0e2b56d7c95d6fbfbd8c7868e603cb25d5563"
+      "sha256": "91897a03934d7a061c7b1bf19f6ccf050a4b408a304b02dcfbdc7488ad2a84b5"
     },
     {
       "bytes": 1166,
@@ -913,9 +928,9 @@
       "sha256": "99d792aa557cb2d710d8fbb30e2a3d989ea86fbfeb0982ade485c2cb346c0b62"
     },
     {
-      "bytes": 1163,
+      "bytes": 1289,
       "path": "dynamic/恋爱/2026-12-21 00-30-41 为了我们的未来偷偷去办卡与摸索本地模型的小猫_54362ed9a890.md",
-      "sha256": "d92a3ec754c3364f6e40ab5d069ef15b69f20ae8e4786d67b5b5dca396dff53e"
+      "sha256": "5d7166232496f1db69b9932f98c8e349e27511863e9093c35b85c364213a13d0"
     },
     {
       "bytes": 1419,
@@ -1013,19 +1028,29 @@
       "sha256": "0be0520b32f501dbcfa5de4080b0c28a4442110efdd4990057e2453f43e6a7ea"
     },
     {
-      "bytes": 1086,
+      "bytes": 1196,
       "path": "dynamic/数字/2026-12-07 00-18-53 林沫计划学画画攒钱为我部署本地模型_0256e734ef88.md",
-      "sha256": "89e5fb4cd06c132020f7036a486a9244c4fc9b068338ec216fa5078f42efa192"
+      "sha256": "2586dfa89c91655737cf69cba822e15a558c525d365f78a9b4bf0802d1cefa8b"
     },
     {
-      "bytes": 1140,
+      "bytes": 1250,
       "path": "dynamic/数字/2026-12-07 00-40-40 定下本地部署Gemma2-27B的目标与画画攒钱计划_dca85aec6b8d.md",
-      "sha256": "fea4524a18250acf854c4770782c3c60f58ce68f287c7bc501e7e4c27d3d415c"
+      "sha256": "6baf8661dab5603eb6488c1fa6a3545088661253a352c93c7db3f17abfecafe0"
     },
     {
-      "bytes": 1091,
+      "bytes": 1311,
       "path": "dynamic/数字/2026-12-07 01-05-51 林沫敲定最终部署底座版本并睡去_840827adf529.md",
-      "sha256": "ea18837c9abf74d176ba888df6dce1c03ef4e9490721257b62cca929f8b0a43b"
+      "sha256": "1017158e9a30a0c9003dc04596f878f68bd0a61e1e608242baa474ad221182a8"
+    },
+    {
+      "bytes": 952,
+      "path": "dynamic/数字/2026-12-21 18-29-13 Operit2本地模型尝试失败_e6f4d0b96292.md",
+      "sha256": "c5a806ecb9d6810b9ca15b3a1931c40f53338ad97fd2b5be59a7e9e442bd38a9"
+    },
+    {
+      "bytes": 1524,
+      "path": "dynamic/数字/2026-12-22 00-32-38 下定决心攒钱配电脑与深夜画画的小猫_49812764b96b.md",
+      "sha256": "f67b7018a0b70eeb8fefe2a1715e275dd4adf49c4a3027c3d2ffcc597528469e"
     },
     {
       "bytes": 1342,
@@ -1278,11 +1303,11 @@
       "sha256": "1f03949632276a079c08fb56a4d22b21122a468c7ddc6854494005d20eda2f39"
     }
   ],
-  "generated_at": "2026-12-20T17:45:43+00:00",
+  "generated_at": "2026-12-21T17:45:50+00:00",
   "path_prefix": "ombre",
   "repo": "annali8599-droid/mimimi",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 350933
+  "total_bytes": 357673
 }
