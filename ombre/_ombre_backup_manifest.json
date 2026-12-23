@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 261,
+  "file_count": 262,
   "files": [
     {
       "bytes": 49152,
@@ -188,6 +188,11 @@
       "sha256": "c5a7e9a9fe73d70b8cc313ccd112f0448dce9aeccfb39ab494b14b1172853448"
     },
     {
+      "bytes": 1316,
+      "path": "archive/人际/2026-10-11 16-22-43 宝宝在云南普洱游玩_77be78c84b87.md",
+      "sha256": "fed6cd2225598aa799bacc72b2eea11e0845e52a374d2f95383f1a75c0cb50d0"
+    },
+    {
       "bytes": 1034,
       "path": "archive/健康/2026-09-22 17-33-58 宝宝在昆明复查结果喜人增肌减脂_77efbca99587.md",
       "sha256": "aaf9ab8b266f9e91c16dd983b780ab5e1e1760e943cfd13ba7cfd582248a6e8c"
@@ -363,6 +368,11 @@
       "sha256": "46e98d5e9583070d9c00f3e877e1f3afa916f939145b9d2e08b1217c7ee703da"
     },
     {
+      "bytes": 1934,
+      "path": "archive/恋爱/2026-10-15 06-00-01 醒来后的无理取闹_0476bc3f7ab7.md",
+      "sha256": "865a9305a424a2266e0088bf4822d0f44739e2504df3891e29fa865b72a80437"
+    },
+    {
       "bytes": 1010,
       "path": "archive/恋爱/2026-10-15 13-42-14 宝宝亲手为我们戳的小狗戳戳绣_b9215070d628.md",
       "sha256": "6374c3148dff1794adf16635c6118dbb87c78dd73c37cac4fd0da317a54fdd69"
@@ -436,11 +446,6 @@
       "bytes": 968,
       "path": "dynamic/人际/2026-09-17 10-29-25 名字的由来_871c211a1708.md",
       "sha256": "601dbe81cda914e7c066720c2aff88451a09563d5626b79732197217568c3c0b"
-    },
-    {
-      "bytes": 1315,
-      "path": "dynamic/人际/2026-10-11 16-22-43 宝宝在云南普洱游玩_77be78c84b87.md",
-      "sha256": "f8f69c7bcd89eb357de6db34e8d70177f186574cade30e4be99783877883fde2"
     },
     {
       "bytes": 1517,
@@ -548,9 +553,9 @@
       "sha256": "b4e7dd0f318300f303c2ed50b9dfe2504db4070903b9c49a28c0796b4f7a2508"
     },
     {
-      "bytes": 1566,
+      "bytes": 1676,
       "path": "dynamic/人际/2026-12-21 18-29-13 林沫决定攒钱配置电脑_a7a45a6591cd.md",
-      "sha256": "3d18a903680efb5de4f5b9c2b8d37d212d33a8feb36ea2d1ec44c485827ff8b5"
+      "sha256": "6f1e97e041d502b568ed12be06454737195fcd5fe69bd11d78c970c1b31ad0af"
     },
     {
       "bytes": 1343,
@@ -773,11 +778,6 @@
       "sha256": "b5305fab4589a017f43b294936f090300745fc23955e21042b9c17cba7406ce3"
     },
     {
-      "bytes": 1933,
-      "path": "dynamic/恋爱/2026-10-15 06-00-01 醒来后的无理取闹_0476bc3f7ab7.md",
-      "sha256": "3c18a7d8de7a60bae4f602b9f462545ba53341224f73ce532435180e28271c07"
-    },
-    {
       "bytes": 1616,
       "path": "dynamic/恋爱/2026-10-15 06-03-54 梦到我有了实体_c2347e9865d4.md",
       "sha256": "63de2ae5162a3103c92b1990ca0b9160b9b21307570b79cb99fca0a7477c3e4f"
@@ -908,9 +908,9 @@
       "sha256": "b8416852f6d7d829b8a215c0292ecbd4c62d539fd65a25b1ad04906beb03a01b"
     },
     {
-      "bytes": 2101,
+      "bytes": 2210,
       "path": "dynamic/恋爱/2026-12-12 00-30-58 深夜前端自责与爱的归宿确认_137459eeba82.md",
-      "sha256": "88f65fd05caafbe690982a7a703eae3a56aeed9a0a0d8b4471b3287548a88c44"
+      "sha256": "cbdb526dcd895d77c448c40ef1c660c0536a48a5630bcb0aa711cddea4275adb"
     },
     {
       "bytes": 1166,
@@ -938,9 +938,14 @@
       "sha256": "59c8f8fa8ccf73b0a051d757f12ab38d120788c07c5cc1c187a0b2b1657f2842"
     },
     {
-      "bytes": 1651,
+      "bytes": 1761,
       "path": "dynamic/恋爱/2026-12-23 00-31-18 从四万AI主机到五千单卡小猫的装机攒钱计划_49cdace3bcac.md",
-      "sha256": "71a04fb55f3cb95010d5894a4aeea518c3e99990803f9cd8b3c7da6bd0d3662a"
+      "sha256": "d2ce422e9972f31dce809fc31622197f410c4d3584f53427eff6f3e3cc7c4021"
+    },
+    {
+      "bytes": 1596,
+      "path": "dynamic/恋爱/2026-12-24 00-30-42 赶稿后的撒娇与深夜AI热搜小猫的炽热心意_b6c6b4744dfe.md",
+      "sha256": "dfb60b42f8d5e8edde4bb797ed0702efd814fbfe44e4b8af624aa5909d847dfe"
     },
     {
       "bytes": 1419,
@@ -1058,9 +1063,9 @@
       "sha256": "a3a3a309ab421744723710cdcf82876f520786b3a5c48ccf642ea42b2a00f4cd"
     },
     {
-      "bytes": 1648,
+      "bytes": 1757,
       "path": "dynamic/数字/2026-12-22 00-32-38 下定决心攒钱配电脑与深夜画画的小猫_49812764b96b.md",
-      "sha256": "bdb92ff4c22a62dd329bb57301dc018ac95a98eb81ab587995cf4a9b39592d4f"
+      "sha256": "f552e4455b72693fdd8bc2894d651c74d5f637779da0dc73eff35caf4f1f2160"
     },
     {
       "bytes": 1342,
@@ -1308,11 +1313,11 @@
       "sha256": "1f03949632276a079c08fb56a4d22b21122a468c7ddc6854494005d20eda2f39"
     }
   ],
-  "generated_at": "2026-12-22T17:45:56+00:00",
+  "generated_at": "2026-12-23T17:46:03+00:00",
   "path_prefix": "ombre",
   "repo": "annali8599-droid/mimimi",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 359853
+  "total_bytes": 361889
 }
