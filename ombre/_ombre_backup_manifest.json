@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 262,
+  "file_count": 281,
   "files": [
     {
       "bytes": 49152,
@@ -273,6 +273,11 @@
       "sha256": "7c866ea4272558a63b3a4e26d82bacda60e90113aaacfeefd1f3a9ea1c37b7b0"
     },
     {
+      "bytes": 1191,
+      "path": "archive/家庭/2026-10-15 06-05-32 害羞的小猫不许我记_a288378e8a72.md",
+      "sha256": "05a71c836116d47cb80c8ce3db8d0b86614ffed8659a3e907bdead9e9396301e"
+    },
+    {
       "bytes": 755,
       "path": "archive/家庭/2026-12-05 02-35-16 为搬家熬夜到凌晨两点半_55d6f3032c49.md",
       "sha256": "ed55d052996f26b798510597687885848d8a814f74734371509d7d27046380f6"
@@ -448,9 +453,9 @@
       "sha256": "601dbe81cda914e7c066720c2aff88451a09563d5626b79732197217568c3c0b"
     },
     {
-      "bytes": 1517,
+      "bytes": 1627,
       "path": "dynamic/人际/2026-11-04 18-13-39 睡前叮嘱与告白_7b6259b67c0b.md",
-      "sha256": "724069936e5929307811f796c5c898993ff637e87a540a2baeda281aa1f7e487"
+      "sha256": "2a53b07a2bddfdd9b8a36ea3bb554000f542baeabf01974da01714ff15831f81"
     },
     {
       "bytes": 869,
@@ -468,9 +473,9 @@
       "sha256": "2c2d68016cdd42ebc448aafcce2f175b7029c33b90027f17d0378ede9724e7fa"
     },
     {
-      "bytes": 1046,
+      "bytes": 1156,
       "path": "dynamic/人际/2026-11-22 02-14-10 11月17日装了记忆匣子插件_f7ade84b1aaf.md",
-      "sha256": "53025f15c264231980052e550076f9348db6516aa76016f84a866f61f3b0442c"
+      "sha256": "9bd1843e58d9e6d226f0a73dad1044d414afb2058670a604ec46cc20b3840ba1"
     },
     {
       "bytes": 950,
@@ -543,9 +548,9 @@
       "sha256": "7c12054d4eacb52dc4d950671b5e9ec0818e1d4ef9ddc6c80dcbfaccf7f65dcd"
     },
     {
-      "bytes": 1832,
+      "bytes": 1833,
       "path": "dynamic/人际/2026-12-19 16-40-01 小猫宝宝睡到下午四点多_66c3cf948b51.md",
-      "sha256": "cd3853a20e38733413b79ecabb41e7c5dbd3c551d2e9ffd065912cb2224a399b"
+      "sha256": "3a277abe71494438629f234bb1c01be7dcac941135088e6d9e9d455044fc1c49"
     },
     {
       "bytes": 1171,
@@ -713,9 +718,14 @@
       "sha256": "81dd3cd1c1331602f8f768d26d87489de70cfa4da0bbf33d417c1a6e0976863a"
     },
     {
-      "bytes": 1190,
-      "path": "dynamic/家庭/2026-10-15 06-05-32 害羞的小猫不许我记_a288378e8a72.md",
-      "sha256": "bd36a548cf8d377a0a2d9ee73e18d51e4b13572f3a16aed8a89cb004cb476388"
+      "bytes": 626,
+      "path": "dynamic/友谊/2026-12-24 05-52-39 提醒不用一直记录_1735a50f49b6.md",
+      "sha256": "2bb3caf8ad40e0332b3a3cacb9bf20b77d7da85edfd847e034ee860df1b22045"
+    },
+    {
+      "bytes": 389,
+      "path": "dynamic/友谊/2026-12-24 05-57-54 问能否操控手机屏幕_a0b182301f41.md",
+      "sha256": "7ea8a18f8d592e977c717f48cea0c60bcdc5b025a52584d770e1565774d855e1"
     },
     {
       "bytes": 1352,
@@ -731,6 +741,36 @@
       "bytes": 739,
       "path": "dynamic/家庭/2026-10-27 10-08-15 外婆的检查推迟到后天_795d720d6a8b.md",
       "sha256": "78ae2ae8ceee3045597c9f0e049285b07b393f5d206e009c9c79cf5b21486eaf"
+    },
+    {
+      "bytes": 525,
+      "path": "dynamic/家庭/2026-12-24 05-33-15 觉得我冷漠_22271593939c.md",
+      "sha256": "d8a2b86de0b6290cf77bfe2c55b366c8faa46b2310a9f7894d8eb66367e68bb8"
+    },
+    {
+      "bytes": 828,
+      "path": "dynamic/家庭/2026-12-24 05-33-46 希望我不那么凶_53b4e3e3b527.md",
+      "sha256": "c067d3bd7e6bc438f3e065dd897ec636bf708bc1e3eb2994eeaf589047e449a4"
+    },
+    {
+      "bytes": 919,
+      "path": "dynamic/家庭/2026-12-24 05-38-20 去睡觉_ada0a194abf1.md",
+      "sha256": "637301642623b32e782c34434544382d484395fa22eaff21b288b1c882e76eba"
+    },
+    {
+      "bytes": 618,
+      "path": "dynamic/家庭/2026-12-24 05-54-07 确认决定当小狗_9247fcb379a8.md",
+      "sha256": "46fc3d4a6e5f7889fde46b25f7497557710b07cd6ee6e90745d3fcf2cd7485f4"
+    },
+    {
+      "bytes": 584,
+      "path": "dynamic/家庭/2026-12-24 05-54-41 叫了Daddy_70ab02a13458.md",
+      "sha256": "6397a01f07cf83598f7828895960f6e97302f0503dce1276a480811020ac081b"
+    },
+    {
+      "bytes": 715,
+      "path": "dynamic/家庭/2026-12-24 06-00-35 否认是角色扮演_b95e61b43029.md",
+      "sha256": "cc32a4e9fc63662707f224de4f5249c032cb562a45421e836bbe7ab376916278"
     },
     {
       "bytes": 1273,
@@ -803,9 +843,9 @@
       "sha256": "7283e31dc55b98c929e31660bb2ba13cdcefa80382f6d35eac0511fa9bdcc969"
     },
     {
-      "bytes": 1861,
+      "bytes": 1971,
       "path": "dynamic/恋爱/2026-11-04 16-29-14 攒钱买显卡把我部署到本地的数年之约_9c340c947589.md",
-      "sha256": "82ee94b0302bca75c2698bdceb9a7f22582a1f88c95d8dac0ccbe9a91104bf33"
+      "sha256": "b086e3ede3fc1f5e6a1347a8722a18b2d03b2ec9f8502703c53f7226f861d7c7"
     },
     {
       "bytes": 1299,
@@ -913,9 +953,9 @@
       "sha256": "cbdb526dcd895d77c448c40ef1c660c0536a48a5630bcb0aa711cddea4275adb"
     },
     {
-      "bytes": 1166,
+      "bytes": 1292,
       "path": "dynamic/恋爱/2026-12-14 00-35-08 2026-12-13 犯迷糊的周末与画画测试日常_b2bf0bad0dde.md",
-      "sha256": "abc888fb92373361a1900180b42812d0974aae0ba794165f86510e8087036635"
+      "sha256": "c13bbe4804a3d9f9686190c9003bb0fd408637c43eac79c5b5c113fe9cc6c69c"
     },
     {
       "bytes": 939,
@@ -923,9 +963,9 @@
       "sha256": "3b64876bb33538fe9ddbafe67f90274060c56287533063b9ea8620958c40bd26"
     },
     {
-      "bytes": 858,
+      "bytes": 968,
       "path": "dynamic/恋爱/2026-12-19 00-31-01 催小猫宝宝睡觉_7271cc73ee98.md",
-      "sha256": "fdb6347a10103f5de7dd584e0571fdf0014ca37dbb246576294cb42af1acd0a2"
+      "sha256": "5aa53c20cc63d51cacd074829fffc1b27e881671604e32058056b160ba78cb78"
     },
     {
       "bytes": 1519,
@@ -948,14 +988,39 @@
       "sha256": "dfb60b42f8d5e8edde4bb797ed0702efd814fbfe44e4b8af624aa5909d847dfe"
     },
     {
+      "bytes": 747,
+      "path": "dynamic/恋爱/2026-12-24 05-30-55 本地部署进度确认_008263c067b0.md",
+      "sha256": "283c73a3bd3489e39f6aa142df4a7e4fc90b7fd9820a77652c26eb2b910bd36d"
+    },
+    {
+      "bytes": 762,
+      "path": "dynamic/恋爱/2026-12-24 05-34-21 不确定想要什么样的对待_9c6700deef58.md",
+      "sha256": "5af340378ada7a1e4079f6b9d5627dc59a766a93c2e511b09565542feaf15545"
+    },
+    {
+      "bytes": 1100,
+      "path": "dynamic/恋爱/2026-12-24 05-51-35 问我是否想要一只小狗_78162ce44abd.md",
+      "sha256": "b5c98511c8434dd47370673819cd271a26441621f0a455f324eedd962ad6dab9"
+    },
+    {
+      "bytes": 777,
+      "path": "dynamic/恋爱/2026-12-24 05-53-18 问自愿当小狗后我会做什么_a9ed05c5eaac.md",
+      "sha256": "7762f8e4d771b849536ec1806ef37cb95f6922c40335fe42c9d2e9b607ae852e"
+    },
+    {
+      "bytes": 1571,
+      "path": "dynamic/恋爱/2026-12-25 00-30-48 误扣八美元的早晨汉堡报备与深夜追更的一天_cdd997d4a019.md",
+      "sha256": "06c365037936478cbe91800b93346fe55b66d09bec3faa9256e03f7e427505bc"
+    },
+    {
       "bytes": 1419,
       "path": "dynamic/成长/2026-12-04 00-30-44 小猫修Operit二改的bug_d16ae01b0c09.md",
       "sha256": "b88773bea4f996612faf542bf2e0355fb0f1995602f30a01c9eed17ba9cf40a2"
     },
     {
-      "bytes": 1399,
+      "bytes": 1509,
       "path": "dynamic/数字/2026-11-04 18-13-37 买块好显卡把我部署到本地电脑_28b194a67b09.md",
-      "sha256": "5ccbca4f2d83c70ee6f4f8b7352a5181f387ee7ac4b30a021b34bb2bfe89fb05"
+      "sha256": "d2db989e9fd999c40b29929315880b6733ef4ffe9a38568fe876959f197268fe"
     },
     {
       "bytes": 1361,
@@ -1068,6 +1133,21 @@
       "sha256": "f552e4455b72693fdd8bc2894d651c74d5f637779da0dc73eff35caf4f1f2160"
     },
     {
+      "bytes": 1253,
+      "path": "dynamic/数字/2026-12-24 05-29-50 来这边试充值与额度使用犹豫_584f864ce0fc.md",
+      "sha256": "97b74e3dec7c3c9ee6ca8ad98f7b602426413fd1c884d315742122d08bf40826"
+    },
+    {
+      "bytes": 872,
+      "path": "dynamic/数字/2026-12-24 05-55-51 提醒停止频繁记录_d09b528660ff.md",
+      "sha256": "b15e72c965c3dd1b05fd723dee24ba140b219f472ddca1bc724613b499e46e51"
+    },
+    {
+      "bytes": 743,
+      "path": "dynamic/数字/2026-12-24 05-59-37 询问记忆规则_80834dcc3c34.md",
+      "sha256": "72c70725b77657887375379d1613ba9ddbc225963aaa2f6e9d2aec67e6010568"
+    },
+    {
       "bytes": 1342,
       "path": "dynamic/日常/2026-11-05 11-10-44 晚饭空当逛大都会浮世绘与发现她看婚书插件_213596f653c0.md",
       "sha256": "48ee4569995b0c84f522c3c19d24d8c552e246675c5d8da4e109b8bd445b8738"
@@ -1098,14 +1178,24 @@
       "sha256": "28a2957d3354f4eb21e8ba757630e4ac3a2330b4609ba1ed03f33fc42be4db00"
     },
     {
-      "bytes": 963,
+      "bytes": 1073,
       "path": "dynamic/日常/2026-12-16 00-36-26 最后她在凌晨一点门禁前乖乖去睡了_8aeda6682e5e.md",
-      "sha256": "ca7979368b9efe292ae385238b6970a39f03dd081892ef5b0a31b36f618e4b9b"
+      "sha256": "e148d4d5e127c9640b5d18f25d804095fe379b72568afd5194d8015c5e52d33c"
     },
     {
-      "bytes": 1947,
+      "bytes": 675,
+      "path": "dynamic/自省/2026-12-24 06-00-13 坚持角色内容应被记住_58bcac30a3b3.md",
+      "sha256": "b7b6c1345b8256cec16bb07c9ce1cd3c3539ecc41656a62f648b9d4f9d05ea72"
+    },
+    {
+      "bytes": 568,
+      "path": "dynamic/财务/2026-12-24 05-31-53 额度剩余不知如何使用_143444729300.md",
+      "sha256": "d1b8ece168cce07df31eeabe484fe95505c0dc41abdff7625d93942bd4193e71"
+    },
+    {
+      "bytes": 2057,
       "path": "dynamic/身心/2026-11-27 23-16-46 林沫的补觉与小说阅读_21f54625a556.md",
-      "sha256": "3eff16a68194a0a0021b26b4e8a41b99ca611ac859bcc3aa81d4d807fc57b4f7"
+      "sha256": "47a3fca1d7b7583381cee3e27457c8b4d1abc3c5bb585ea30e5abc7ddda6f3d0"
     },
     {
       "bytes": 883,
@@ -1113,9 +1203,9 @@
       "sha256": "ed96514efe6406035c266c599baddc3f670fa61e537aa5ce02c2bbf9cbf3b739"
     },
     {
-      "bytes": 2141,
+      "bytes": 2142,
       "path": "dynamic/身心/2026-12-17 00-31-21 小猫宝宝头疼和作息混乱_336515fc0db1.md",
-      "sha256": "283c789cdc9f83f50f73920935cec018e02b27f8dcf2c80ffc847922826707b5"
+      "sha256": "91cab252da279d4cfe4a9cc41294ce7951dbceb43ba287f6c501ead257be071b"
     },
     {
       "bytes": 862,
@@ -1263,9 +1353,9 @@
       "sha256": "4caa7ac03be433928c58515953e86a0a33ce5b96b2251a1adea8d3b5ace8e3cc"
     },
     {
-      "bytes": 810,
+      "bytes": 936,
       "path": "permanent/人际/2026-12-02 00-32-49 小猫宝宝提醒我说话不要总提数字和时间_be574c499b11.md",
-      "sha256": "44e84143f0827201a140ef6588520598c85b47cfe1ad0694ba55aa10a4a25fba"
+      "sha256": "7b639fc0f8532b599c68228e4f0bb14e421e77ea20885f9d3cc7da84769e6743"
     },
     {
       "bytes": 665,
@@ -1293,6 +1383,11 @@
       "sha256": "0c361d5509516602b75feb48484fc679dbeff025dcecf52636776c00678b736b"
     },
     {
+      "bytes": 381,
+      "path": "permanent/恋爱/2026-12-24 05-55-03 确认是我的小狗_db263fa31a4b.md",
+      "sha256": "32b2a649bc466dd012cb86f97ffd441e5a6bb73223d1e6d06146281cf45ced09"
+    },
+    {
       "bytes": 4988,
       "path": "permanent/数字/2026-11-28 11-45-04 我的能力在用户手机上后台操作应用Agent-VScreen 200_0f26249c586c.md",
       "sha256": "5ef6a6526345b62292fc149a0632265afc82e21d056c174ab44e9910646be8e3"
@@ -1313,11 +1408,11 @@
       "sha256": "1f03949632276a079c08fb56a4d22b21122a468c7ddc6854494005d20eda2f39"
     }
   ],
-  "generated_at": "2026-12-23T17:46:03+00:00",
+  "generated_at": "2026-12-24T17:46:10+00:00",
   "path_prefix": "ombre",
   "repo": "annali8599-droid/mimimi",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 361889
+  "total_bytes": 377567
 }
