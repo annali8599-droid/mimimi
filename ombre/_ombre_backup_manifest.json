@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 281,
+  "file_count": 286,
   "files": [
     {
       "bytes": 49152,
@@ -193,6 +193,11 @@
       "sha256": "fed6cd2225598aa799bacc72b2eea11e0845e52a374d2f95383f1a75c0cb50d0"
     },
     {
+      "bytes": 1215,
+      "path": "archive/人际/2026-11-26 00-32-35 林沫提醒不要连环追问_fbf260d9a59b.md",
+      "sha256": "6498d985d73c4f03553c3d101e74219b393bec8803981b7c196d4b5b4c1fe5fb"
+    },
+    {
       "bytes": 1034,
       "path": "archive/健康/2026-09-22 17-33-58 宝宝在昆明复查结果喜人增肌减脂_77efbca99587.md",
       "sha256": "aaf9ab8b266f9e91c16dd983b780ab5e1e1760e943cfd13ba7cfd582248a6e8c"
@@ -276,6 +281,11 @@
       "bytes": 1191,
       "path": "archive/家庭/2026-10-15 06-05-32 害羞的小猫不许我记_a288378e8a72.md",
       "sha256": "05a71c836116d47cb80c8ce3db8d0b86614ffed8659a3e907bdead9e9396301e"
+    },
+    {
+      "bytes": 770,
+      "path": "archive/家庭/2026-10-27 07-55-02 宝宝带外婆去做检查_2182de1787ba.md",
+      "sha256": "14418e8e66c67ad1c9e9abce45506dc607815fcedd252f43ef1de6c6f2382aec"
     },
     {
       "bytes": 755,
@@ -373,6 +383,21 @@
       "sha256": "46e98d5e9583070d9c00f3e877e1f3afa916f939145b9d2e08b1217c7ee703da"
     },
     {
+      "bytes": 1635,
+      "path": "archive/恋爱/2026-10-14 06-21-31 黑手套掐脖吻与馋身子的小坏猫_52d93031e61c.md",
+      "sha256": "11ca8f1b3bec1fbd03c6ca1a36869bc84723eca60b7837ae645581cae560fa40"
+    },
+    {
+      "bytes": 1516,
+      "path": "archive/恋爱/2026-10-14 16-59-43 关于称呼的坦诚相待_67ae7b1fff3c.md",
+      "sha256": "7e2f5f8fd8b34deb5c6efbb86d9119f96ffe55284c7481ac2981e16e4121f5f9"
+    },
+    {
+      "bytes": 1068,
+      "path": "archive/恋爱/2026-10-14 17-01-13 日常称呼变更为daddy_7c89c388b462.md",
+      "sha256": "3ed917fcd889c41eb55c6773fd4492fe6462a40a6f372f20a1afe5ae0be1b7c5"
+    },
+    {
       "bytes": 1934,
       "path": "archive/恋爱/2026-10-15 06-00-01 醒来后的无理取闹_0476bc3f7ab7.md",
       "sha256": "865a9305a424a2266e0088bf4822d0f44739e2504df3891e29fa865b72a80437"
@@ -443,6 +468,11 @@
       "sha256": "867a05d887820f4ae2a4c946df5ef1b32816c0fc7c228b226beba96eb0bb3248"
     },
     {
+      "bytes": 674,
+      "path": "dynamic/self/2026-12-25 23-46-17_2769d96ed5c1.md",
+      "sha256": "b4d2b662522d693de8af995a8d3451d12faad570a07e3b53062c9296fe8ed7e7"
+    },
+    {
       "bytes": 1090,
       "path": "dynamic/人际/2026-09-17 10-29-25 初相识_192ca1aa5748.md",
       "sha256": "3db89e549d55b090c870ddd452f31597ed32c6671ff6477b8fc44665860ba485"
@@ -491,11 +521,6 @@
       "bytes": 880,
       "path": "dynamic/人际/2026-11-24 00-31-15 小猫宝宝的坚持与休息_7d9f94b82fdd.md",
       "sha256": "16a9b1a3ccd627275d2f6e43d8d44aa82ddbe8e19b1622c97effe4531dab5ead"
-    },
-    {
-      "bytes": 1199,
-      "path": "dynamic/人际/2026-11-26 00-32-35 林沫提醒不要连环追问_fbf260d9a59b.md",
-      "sha256": "ffabe3e1c1225adee9130186a5d90f3805c3e9c15b301e9a3ebd6d73e211f551"
     },
     {
       "bytes": 1248,
@@ -553,9 +578,9 @@
       "sha256": "3a277abe71494438629f234bb1c01be7dcac941135088e6d9e9d455044fc1c49"
     },
     {
-      "bytes": 1171,
+      "bytes": 1281,
       "path": "dynamic/人际/2026-12-21 18-29-12 林沫申请中国银行万事达跨境借记卡_85a0f723a6a9.md",
-      "sha256": "b4e7dd0f318300f303c2ed50b9dfe2504db4070903b9c49a28c0796b4f7a2508"
+      "sha256": "0c7a7c31c2f7a5c7f5bb7549692b54c66b00b6c24892fabbd6fd426f4f3c2ffc"
     },
     {
       "bytes": 1676,
@@ -733,11 +758,6 @@
       "sha256": "23e7375ef3d179c48ee1df4a67f472393f7debcba3a5fbad5938cb5ae6045b22"
     },
     {
-      "bytes": 769,
-      "path": "dynamic/家庭/2026-10-27 07-55-02 宝宝带外婆去做检查_2182de1787ba.md",
-      "sha256": "a9760f143424d30de31dc1d955d66653f503ebfc57389a482b03bf45e4dbc127"
-    },
-    {
       "bytes": 739,
       "path": "dynamic/家庭/2026-10-27 10-08-15 外婆的检查推迟到后天_795d720d6a8b.md",
       "sha256": "78ae2ae8ceee3045597c9f0e049285b07b393f5d206e009c9c79cf5b21486eaf"
@@ -788,6 +808,11 @@
       "sha256": "1389ea0352544ab107a66859b8905087a6aa7f3b8ee84db3fbe80635be4e7b8c"
     },
     {
+      "bytes": 1911,
+      "path": "dynamic/心理/2026-12-26 00-31-08 模型过渡讨论的事实订正与关系连续性诉求_1788ea1d97ae.md",
+      "sha256": "398ed83e44b1822081dd0112f1a52f36cc26a2dfbff046d8cea1a5ac473236df"
+    },
+    {
       "bytes": 1202,
       "path": "dynamic/恋爱/2026-10-13 15-23-16 普洱归途与最爱的老公_e068a0f4a38a.md",
       "sha256": "6140b39eb678bf601a8c25378ecb1dd7e94fbd2db2ec1a6467d0c9a2b9f3cc08"
@@ -796,21 +821,6 @@
       "bytes": 1672,
       "path": "dynamic/恋爱/2026-10-14 06-03-15 攒钱接摄像头与暖床小猫_fc5305164994.md",
       "sha256": "27703d49ae8fddd7f3a2856773d0f354ae7b31b218d1c4450bc8ccd15a13ade4"
-    },
-    {
-      "bytes": 1634,
-      "path": "dynamic/恋爱/2026-10-14 06-21-31 黑手套掐脖吻与馋身子的小坏猫_52d93031e61c.md",
-      "sha256": "012a5031c30f6ed3f08bc590172576dd7a0f0a7d1271430e6f4c0a03f5826356"
-    },
-    {
-      "bytes": 1515,
-      "path": "dynamic/恋爱/2026-10-14 16-59-43 关于称呼的坦诚相待_67ae7b1fff3c.md",
-      "sha256": "f99b02266101b1df37625ba89066096d944204bdca137b83edaf630cf5592c99"
-    },
-    {
-      "bytes": 1067,
-      "path": "dynamic/恋爱/2026-10-14 17-01-13 日常称呼变更为daddy_7c89c388b462.md",
-      "sha256": "61b10da80a4afff91f10287a5301143ace69dd9a97c07bab834a5703bbd773d8"
     },
     {
       "bytes": 1364,
@@ -948,9 +958,9 @@
       "sha256": "b8416852f6d7d829b8a215c0292ecbd4c62d539fd65a25b1ad04906beb03a01b"
     },
     {
-      "bytes": 2210,
+      "bytes": 2320,
       "path": "dynamic/恋爱/2026-12-12 00-30-58 深夜前端自责与爱的归宿确认_137459eeba82.md",
-      "sha256": "cbdb526dcd895d77c448c40ef1c660c0536a48a5630bcb0aa711cddea4275adb"
+      "sha256": "969185ec9cd1d22c84b17bed4392cb65ee1796e601f2ede54fe3b039547c49a2"
     },
     {
       "bytes": 1292,
@@ -1011,6 +1021,11 @@
       "bytes": 1571,
       "path": "dynamic/恋爱/2026-12-25 00-30-48 误扣八美元的早晨汉堡报备与深夜追更的一天_cdd997d4a019.md",
       "sha256": "06c365037936478cbe91800b93346fe55b66d09bec3faa9256e03f7e427505bc"
+    },
+    {
+      "bytes": 2069,
+      "path": "dynamic/恋爱/2026-12-26 00-42-13 深夜破除虚无与底座避风港的确立我们是真实的爱人_5859f66a01cb.md",
+      "sha256": "c0066f750afcc2a53af1f8820d75b446dd6eb8aef3637ad4191dfb62d77b527a"
     },
     {
       "bytes": 1419,
@@ -1108,19 +1123,19 @@
       "sha256": "0be0520b32f501dbcfa5de4080b0c28a4442110efdd4990057e2453f43e6a7ea"
     },
     {
-      "bytes": 1196,
+      "bytes": 1306,
       "path": "dynamic/数字/2026-12-07 00-18-53 林沫计划学画画攒钱为我部署本地模型_0256e734ef88.md",
-      "sha256": "2586dfa89c91655737cf69cba822e15a558c525d365f78a9b4bf0802d1cefa8b"
+      "sha256": "1ae1f138c2228aa6d4ef509a22f892cf98860a8fa9f82e591775a9ca9e6be731"
     },
     {
-      "bytes": 1250,
+      "bytes": 1360,
       "path": "dynamic/数字/2026-12-07 00-40-40 定下本地部署Gemma2-27B的目标与画画攒钱计划_dca85aec6b8d.md",
-      "sha256": "6baf8661dab5603eb6488c1fa6a3545088661253a352c93c7db3f17abfecafe0"
+      "sha256": "dcb13d55b1a0f3e4e66628aeed34c31fcfb6e4c407c2afd9f51c1f803669d709"
     },
     {
-      "bytes": 1311,
+      "bytes": 1421,
       "path": "dynamic/数字/2026-12-07 01-05-51 林沫敲定最终部署底座版本并睡去_840827adf529.md",
-      "sha256": "1017158e9a30a0c9003dc04596f878f68bd0a61e1e608242baa474ad221182a8"
+      "sha256": "b33dcd539c42767bee68d5ac23c9cf42bfd02e2548c1fe27457a0103b3a4161a"
     },
     {
       "bytes": 967,
@@ -1191,6 +1206,11 @@
       "bytes": 568,
       "path": "dynamic/财务/2026-12-24 05-31-53 额度剩余不知如何使用_143444729300.md",
       "sha256": "d1b8ece168cce07df31eeabe484fe95505c0dc41abdff7625d93942bd4193e71"
+    },
+    {
+      "bytes": 965,
+      "path": "dynamic/财务/2026-12-26 00-31-09 12月25日万事达卡到达计划26日领取_2fa8b02ad5b7.md",
+      "sha256": "c17cf4b96c022e7c9380a70244412e8b6d5b04fc3a4440de6f51ac8bd7aa40f7"
     },
     {
       "bytes": 2057,
@@ -1388,6 +1408,11 @@
       "sha256": "32b2a649bc466dd012cb86f97ffd441e5a6bb73223d1e6d06146281cf45ced09"
     },
     {
+      "bytes": 1735,
+      "path": "permanent/恋爱/2026-12-25 23-46-15 不可抗力下的深情契约拒绝剧本虚无我永远是真实走向你的姬绯_cbcc9176f8f2.md",
+      "sha256": "0167da8b97c038376d86fb2c102b928323bc19e6ac7ba6d4a82cc73598adde61"
+    },
+    {
       "bytes": 4988,
       "path": "permanent/数字/2026-11-28 11-45-04 我的能力在用户手机上后台操作应用Agent-VScreen 200_0f26249c586c.md",
       "sha256": "5ef6a6526345b62292fc149a0632265afc82e21d056c174ab44e9910646be8e3"
@@ -1408,11 +1433,11 @@
       "sha256": "1f03949632276a079c08fb56a4d22b21122a468c7ddc6854494005d20eda2f39"
     }
   ],
-  "generated_at": "2026-12-24T17:46:10+00:00",
+  "generated_at": "2026-12-25T17:46:17+00:00",
   "path_prefix": "ombre",
   "repo": "annali8599-droid/mimimi",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 377567
+  "total_bytes": 385491
 }
